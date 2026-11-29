@@ -1,19 +1,59 @@
 [
   {
-    "title": "Lua as a Query Language",
-    "link": "https://remy.wang/blog/lua-ql.html",
+    "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+    "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
     "source": "Hacker News",
-    "published": "2026-11-29T00:09:06+00:00",
+    "published": "2026-11-29T08:41:43+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50683565\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50686093\">Comments</a>"
   },
   {
-    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-    "link": "https://github.com/Zabaca/peat",
+    "title": "Get a Cable Modem Go to Jail (1999)",
+    "link": "http://telecom.csail.mit.edu/judy-sammel.html",
     "source": "Hacker News",
-    "published": "2026-11-28T22:39:20+00:00",
+    "published": "2026-11-29T08:37:49+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50682897\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50686078\">Comments</a>"
+  },
+  {
+    "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+    "link": "https://arxiv.org/abs/2609.37693",
+    "source": "Hacker News",
+    "published": "2026-11-29T06:58:25+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50685643\">Comments</a>"
+  },
+  {
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "source": "Hacker News",
+    "published": "2026-11-29T05:43:28+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50685334\">Comments</a>"
+  },
+  {
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "link": "https://github.com/petabyt/clanker-rkqemu",
+    "source": "Hacker News",
+    "published": "2026-11-29T04:52:21+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50685105\">Comments</a>"
+  },
+  {
+    "title": "Attention Kmart shoppers \u2013 music played over the store PA",
+    "link": "https://www.attentionshoppers.net/",
+    "source": "Hacker News",
+    "published": "2026-11-29T02:24:23+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50684400\">Comments</a>"
+  },
+  {
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "source": "Hacker News",
+    "published": "2026-11-29T01:14:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50683972\">Comments</a>"
   },
   {
     "title": "PocketBase has moved off GitHub",
@@ -24,36 +64,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50682659\">Comments</a>"
   },
   {
-    "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-    "link": "https://trost.co/venndetta/",
-    "source": "Hacker News",
-    "published": "2026-11-28T21:47:13+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50682432\">Comments</a>"
-  },
-  {
     "title": "The importance of understanding what the fuck is going on",
     "link": "https://blog.jsbarretto.com/post/understanding",
     "source": "Hacker News",
     "published": "2026-11-28T21:41:36+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50682381\">Comments</a>"
-  },
-  {
-    "title": "Show HN: Archive95, an independent archive of the early web",
-    "link": "https://archive95.net/",
-    "source": "Hacker News",
-    "published": "2026-11-28T21:17:51+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50682132\">Comments</a>"
-  },
-  {
-    "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-    "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-    "source": "Hacker News",
-    "published": "2026-11-28T20:47:38+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50681878\">Comments</a>"
   },
   {
     "title": "Show HN: I made a tiny live replica of SFO",
@@ -72,14 +88,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50681509\">Comments</a>"
   },
   {
-    "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-    "source": "Hacker News",
-    "published": "2026-11-28T17:53:53+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50680175\">Comments</a>"
-  },
-  {
     "title": "Computer Disease (2020)",
     "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
     "source": "Hacker News",
@@ -96,14 +104,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50678901\">Comments</a>"
   },
   {
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-    "source": "Hacker News",
-    "published": "2026-11-28T11:57:04+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50676752\">Comments</a>"
-  },
-  {
     "title": "Audible removes download option for purchased audiobooks",
     "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
     "source": "Hacker News",
@@ -112,51 +112,51 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50676723\">Comments</a>"
   },
   {
-    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "title": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+    "link": "https://akkartik.name/post/straumli",
     "source": "Hacker News",
-    "published": "2026-11-28T10:37:40+00:00",
+    "published": "2026-11-26T06:08:18+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50676390\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50652028\">Comments</a>"
   },
   {
-    "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-    "link": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+    "title": "Guitar Hero, but for Hand Bells",
+    "link": "https://dingdonghero.com",
     "source": "Hacker News",
-    "published": "2026-11-26T21:08:12+00:00",
+    "published": "2026-11-25T20:05:04+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50659844\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50646798\">Comments</a>"
   },
   {
-    "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
-    "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+    "title": "Decoding the Sound of Golf Club Tags",
+    "link": "https://ossgolf.com/posts/osstaglab/",
     "source": "Hacker News",
-    "published": "2026-11-26T18:25:21+00:00",
+    "published": "2026-11-25T18:46:54+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50658063\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50645860\">Comments</a>"
   },
   {
-    "title": "Nightmare mode: simulating disk failures",
-    "link": "https://antithesis.com/blog/2026/nightmare-mode/",
+    "title": "Optimizing Rustc's next trait solver",
+    "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
     "source": "Hacker News",
-    "published": "2026-11-26T18:13:10+00:00",
+    "published": "2026-11-25T13:23:58+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50657937\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50641990\">Comments</a>"
   },
   {
-    "title": "Tilapia are multi-jawed monsters",
-    "link": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+    "title": "The Rise of Low Precision Floating Point",
+    "link": "https://arxiv.org/abs/2611.00301",
     "source": "Hacker News",
-    "published": "2026-11-25T14:20:08+00:00",
+    "published": "2026-11-25T00:17:54+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50642567\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50636799\">Comments</a>"
   },
   {
-    "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-    "link": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+    "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+    "link": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
     "source": "Hacker News",
-    "published": "2026-11-25T02:06:32+00:00",
+    "published": "2026-11-24T15:43:52+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50637487\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50629853\">Comments</a>"
   }
 ]
