@@ -1,19 +1,99 @@
 [
   {
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "source": "Hacker News",
+    "published": "2026-12-04T13:35:38+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50760520\">Comments</a>"
+  },
+  {
+    "title": "Why Aren't We Working Less?",
+    "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+    "source": "Hacker News",
+    "published": "2026-12-04T13:21:58+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50760374\">Comments</a>"
+  },
+  {
+    "title": "Got PQC?",
+    "link": "https://www.gotpqc.com",
+    "source": "Hacker News",
+    "published": "2026-12-04T11:50:20+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50759568\">Comments</a>"
+  },
+  {
+    "title": "An OS with no threads: The Actor Model",
+    "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "source": "Hacker News",
+    "published": "2026-12-04T09:34:13+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50758542\">Comments</a>"
+  },
+  {
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "source": "Hacker News",
+    "published": "2026-12-04T09:15:31+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50758376\">Comments</a>"
+  },
+  {
+    "title": "Avoiding embarrassment is getting expensive",
+    "link": "https://tornikeo.com/avoiding-embarrassment/",
+    "source": "Hacker News",
+    "published": "2026-12-04T07:29:18+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50757548\">Comments</a>"
+  },
+  {
+    "title": "Intellectual Debt After Generative AI",
+    "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "source": "Hacker News",
+    "published": "2026-12-04T07:24:44+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50757517\">Comments</a>"
+  },
+  {
+    "title": "Future of Software Is Open Source",
+    "link": "https://bexx.io/post/future-of-software-is-open-source/",
+    "source": "Hacker News",
+    "published": "2026-12-04T06:34:56+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50757204\">Comments</a>"
+  },
+  {
+    "title": "Keeping HTTPS Connections Safe in Chrome",
+    "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "source": "Hacker News",
+    "published": "2026-12-04T05:16:56+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50756729\">Comments</a>"
+  },
+  {
+    "title": "Plain Text Accounting",
+    "link": "https://plaintextaccounting.org/",
+    "source": "Hacker News",
+    "published": "2026-12-04T04:29:23+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50756452\">Comments</a>"
+  },
+  {
+    "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+    "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "source": "Hacker News",
+    "published": "2026-12-04T04:17:06+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50756380\">Comments</a>"
+  },
+  {
     "title": "Qwen4-35B-A3B",
     "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "source": "Hacker News",
     "published": "2026-12-04T02:12:12+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50755448\">Comments</a>"
-  },
-  {
-    "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
-    "link": "https://ctlogs.dev/",
-    "source": "Hacker News",
-    "published": "2026-12-04T01:05:36+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50754944\">Comments</a>"
   },
   {
     "title": "I quit big tech to build with AI",
@@ -24,38 +104,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50754860\">Comments</a>"
   },
   {
-    "title": "The post-quantum right answers for December 2026",
-    "link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-    "source": "Hacker News",
-    "published": "2026-12-04T00:33:40+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50754649\">Comments</a>"
-  },
-  {
-    "title": "Personal Finance in Claude",
-    "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-    "source": "Hacker News",
-    "published": "2026-12-04T00:23:05+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50754549\">Comments</a>"
-  },
-  {
-    "title": "Jensen Huang\u2019s defiant approach during appearance before Senate committee",
-    "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-    "source": "Hacker News",
-    "published": "2026-12-03T23:09:47+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50753804\">Comments</a>"
-  },
-  {
-    "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-    "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-    "source": "Hacker News",
-    "published": "2026-12-03T21:41:18+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50752861\">Comments</a>"
-  },
-  {
     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
     "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
     "source": "Hacker News",
@@ -64,36 +112,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50751970\">Comments</a>"
   },
   {
-    "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-    "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-    "source": "Hacker News",
-    "published": "2026-12-03T20:15:19+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50751763\">Comments</a>"
-  },
-  {
-    "title": "Flux 3.1 Image",
-    "link": "https://bfl.ai/blog/flux-3-1",
-    "source": "Hacker News",
-    "published": "2026-12-03T18:30:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50750293\">Comments</a>"
-  },
-  {
     "title": "Post-quantum key exchange in Tailscale v1.106",
     "link": "https://tailscale.com/blog/pqc-key-exchange",
     "source": "Hacker News",
     "published": "2026-12-03T18:29:02+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50750276\">Comments</a>"
-  },
-  {
-    "title": "Prelude 9B open European model",
-    "link": "https://openeurollm.eu/blog/prelude-announcement",
-    "source": "Hacker News",
-    "published": "2026-12-03T17:32:51+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50749376\">Comments</a>"
   },
   {
     "title": "Rex is now available to everyone",
@@ -128,35 +152,11 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50747624\">Comments</a>"
   },
   {
-    "title": "Fingerprinting Chess Players by Their Move Timings",
-    "link": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
-    "source": "Hacker News",
-    "published": "2026-12-03T15:40:53+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50747426\">Comments</a>"
-  },
-  {
     "title": "Cloudflare will be fully post-quantum in 2027",
     "link": "https://blog.cloudflare.com/project-quantum-leap/",
     "source": "Hacker News",
     "published": "2026-12-03T12:26:38+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50744609\">Comments</a>"
-  },
-  {
-    "title": "Launching S3 Wormhole",
-    "link": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-    "source": "Hacker News",
-    "published": "2026-12-02T21:15:08+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50736311\">Comments</a>"
-  },
-  {
-    "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-    "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-    "source": "Hacker News",
-    "published": "2026-12-02T21:04:24+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50736151\">Comments</a>"
   }
 ]
