@@ -1,19 +1,67 @@
 [
   {
-    "title": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken",
+    "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+    "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+    "source": "Hacker News",
+    "published": "2026-12-05T03:53:54+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50770069\">Comments</a>"
+  },
+  {
+    "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+    "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "source": "Hacker News",
+    "published": "2026-12-05T01:56:13+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50769342\">Comments</a>"
+  },
+  {
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "link": "https://tinybrowser.ericc.ch/",
+    "source": "Hacker News",
+    "published": "2026-12-05T01:48:41+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50769304\">Comments</a>"
+  },
+  {
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "link": "https://andonlabs.com/evals/mmm-bench",
+    "source": "Hacker News",
+    "published": "2026-12-05T01:02:50+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50769052\">Comments</a>"
+  },
+  {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "link": "https://echo.ls/dots-cwc/",
+    "source": "Hacker News",
+    "published": "2026-12-05T00:32:42+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50768834\">Comments</a>"
+  },
+  {
+    "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+    "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "source": "Hacker News",
+    "published": "2026-12-04T22:28:51+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50767789\">Comments</a>"
+  },
+  {
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "source": "Hacker News",
+    "published": "2026-12-04T22:01:24+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50767519\">Comments</a>"
+  },
+  {
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
     "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
     "source": "Hacker News",
     "published": "2026-12-04T21:25:29+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50767100\">Comments</a>"
-  },
-  {
-    "title": "C64 3D first person game written in assembly by an LLM",
-    "link": "https://github.com/needlestack/lest-c64",
-    "source": "Hacker News",
-    "published": "2026-12-04T19:33:25+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50765708\">Comments</a>"
   },
   {
     "title": "Measuring model capabilities for pacing the frontier",
@@ -22,22 +70,6 @@
     "published": "2026-12-04T19:32:35+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50765700\">Comments</a>"
-  },
-  {
-    "title": "Who Is Accountable for the Acts of AI Systems?",
-    "link": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-    "source": "Hacker News",
-    "published": "2026-12-04T19:20:57+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50765531\">Comments</a>"
-  },
-  {
-    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-    "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-    "source": "Hacker News",
-    "published": "2026-12-04T18:28:08+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50764816\">Comments</a>"
   },
   {
     "title": "Our next chapter: Thunderbird Technologies Corporation",
@@ -80,36 +112,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50764235\">Comments</a>"
   },
   {
-    "title": "Icewind Dale",
-    "link": "https://www.filfre.net/2026/12/icewind-dale/",
-    "source": "Hacker News",
-    "published": "2026-12-04T17:08:25+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50763626\">Comments</a>"
-  },
-  {
-    "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-    "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-    "source": "Hacker News",
-    "published": "2026-12-04T16:47:29+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50763308\">Comments</a>"
-  },
-  {
     "title": "The spectrum between coding and vibe coding",
     "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
     "source": "Hacker News",
     "published": "2026-12-04T16:33:53+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50763084\">Comments</a>"
-  },
-  {
-    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-    "link": "https://github.com/weavon/weavon",
-    "source": "Hacker News",
-    "published": "2026-12-04T16:03:19+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50762625\">Comments</a>"
   },
   {
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -128,35 +136,27 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50762368\">Comments</a>"
   },
   {
-    "title": "Wax: A User-Friendly Syntax for WebAssembly",
-    "link": "https://tarides.com/blog/2026-11-26-wax/",
-    "source": "Hacker News",
-    "published": "2026-12-04T15:12:21+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50761885\">Comments</a>"
-  },
-  {
-    "title": "Got PQC?",
-    "link": "https://www.gotpqc.com",
-    "source": "Hacker News",
-    "published": "2026-12-04T11:50:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50759568\">Comments</a>"
-  },
-  {
-    "title": "An OS with no threads: The Actor Model",
-    "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
-    "source": "Hacker News",
-    "published": "2026-12-04T09:34:13+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50758542\">Comments</a>"
-  },
-  {
     "title": "Intellectual Debt After Generative AI",
     "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
     "source": "Hacker News",
     "published": "2026-12-04T07:24:44+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50757517\">Comments</a>"
+  },
+  {
+    "title": "The Demise of Deno",
+    "link": "https://kitsonkelly.com/posts/demise-of-deno",
+    "source": "Hacker News",
+    "published": "2026-12-03T16:25:15+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50748207\">Comments</a>"
+  },
+  {
+    "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+    "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+    "source": "Hacker News",
+    "published": "2026-12-03T00:58:03+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50739109\">Comments</a>"
   }
 ]
