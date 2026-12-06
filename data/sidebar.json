@@ -1,5 +1,53 @@
 [
   {
+    "title": "LLM UI Smells and How to Avoid Them",
+    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "source": "Hacker News",
+    "published": "2026-12-06T13:36:11+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50783703\">Comments</a>"
+  },
+  {
+    "title": "An Antikythera Field Trip",
+    "link": "https://analogue.press/p/an-antikythera-field-trip",
+    "source": "Hacker News",
+    "published": "2026-12-06T12:57:20+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50783448\">Comments</a>"
+  },
+  {
+    "title": "Local models are good enough now",
+    "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "source": "Hacker News",
+    "published": "2026-12-06T12:32:50+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50783316\">Comments</a>"
+  },
+  {
+    "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "source": "Hacker News",
+    "published": "2026-12-06T07:53:47+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50781892\">Comments</a>"
+  },
+  {
+    "title": "Minisign 2 Is Here",
+    "link": "https://00f.net/2026/12/04/minisign2/",
+    "source": "Hacker News",
+    "published": "2026-12-06T06:49:14+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50781605\">Comments</a>"
+  },
+  {
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "source": "Hacker News",
+    "published": "2026-12-06T05:37:18+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50781297\">Comments</a>"
+  },
+  {
     "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
     "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
     "source": "Hacker News",
@@ -8,52 +56,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50780836\">Comments</a>"
   },
   {
-    "title": "Practical Quantum Safe Bitcoin",
-    "link": "https://github.com/EspressoSystems/PQSB",
-    "source": "Hacker News",
-    "published": "2026-12-06T03:01:19+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50780464\">Comments</a>"
-  },
-  {
-    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-    "source": "Hacker News",
-    "published": "2026-12-06T02:30:00+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50780294\">Comments</a>"
-  },
-  {
-    "title": "NSF \u2013 Accelerated Bachelor's to PhD (AccelPhD)",
-    "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-    "source": "Hacker News",
-    "published": "2026-12-06T02:29:31+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50780292\">Comments</a>"
-  },
-  {
     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
     "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
     "source": "Hacker News",
     "published": "2026-12-06T02:14:12+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50780204\">Comments</a>"
-  },
-  {
-    "title": "Open Music Theory",
-    "link": "https://viva.pressbooks.pub/openmusictheory/",
-    "source": "Hacker News",
-    "published": "2026-12-06T02:03:12+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50780145\">Comments</a>"
-  },
-  {
-    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-    "link": "https://github.com/ActionRetro/nugget-linux",
-    "source": "Hacker News",
-    "published": "2026-12-06T00:37:45+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50779630\">Comments</a>"
   },
   {
     "title": "The bitter lesson for agent memory",
@@ -80,36 +88,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50778049\">Comments</a>"
   },
   {
-    "title": "Science fiction for people who hate science fiction",
-    "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
-    "source": "Hacker News",
-    "published": "2026-12-05T21:10:19+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50777858\">Comments</a>"
-  },
-  {
     "title": "The need for at least a third mobile OS option",
     "link": "https://blog.ovalerio.net/archives/3359",
     "source": "Hacker News",
     "published": "2026-12-05T19:30:07+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50776982\">Comments</a>"
-  },
-  {
-    "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-    "link": "https://dreamstation.systems/personal/dkimdebian.html",
-    "source": "Hacker News",
-    "published": "2026-12-05T19:12:56+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50776787\">Comments</a>"
-  },
-  {
-    "title": "Yes, P-256 is probably cooked",
-    "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-    "source": "Hacker News",
-    "published": "2026-12-05T17:37:21+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50775795\">Comments</a>"
   },
   {
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -120,43 +104,59 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50775641\">Comments</a>"
   },
   {
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "link": "https://mistral.ai/products/vibe/",
+    "title": "The Busy Beaver Frontier (2020) [pdf]",
+    "link": "https://www.scottaaronson.com/papers/bb.pdf",
     "source": "Hacker News",
-    "published": "2026-12-05T15:38:36+00:00",
+    "published": "2026-12-04T19:27:47+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50774578\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50765632\">Comments</a>"
   },
   {
-    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-    "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "title": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
+    "link": "https://www.youtube.com/watch?v=-1AajkwngqM",
     "source": "Hacker News",
-    "published": "2026-12-05T12:51:07+00:00",
+    "published": "2026-12-04T01:36:36+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50772977\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50755200\">Comments</a>"
   },
   {
-    "title": "Your Attention Costs $100k",
-    "link": "https://tornikeo.com/your-attention-costs-100k/",
+    "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
+    "link": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
     "source": "Hacker News",
-    "published": "2026-12-05T10:41:53+00:00",
+    "published": "2026-12-02T13:18:58+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50772169\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50728683\">Comments</a>"
   },
   {
-    "title": "Owls in Towels",
-    "link": "https://owlsintowels.org/",
+    "title": "Variable-Length Integers in Go",
+    "link": "https://kmcd.dev/posts/variable-length-integers/",
     "source": "Hacker News",
-    "published": "2026-12-04T14:55:21+00:00",
+    "published": "2026-12-02T07:25:04+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50761662\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50726214\">Comments</a>"
   },
   {
-    "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
-    "link": "https://github.com/baidu/Unlimited-SVG/",
+    "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+    "link": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
     "source": "Hacker News",
-    "published": "2026-12-01T16:59:41+00:00",
+    "published": "2026-12-01T22:32:34+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50717499\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50722008\">Comments</a>"
+  },
+  {
+    "title": "Dexterity assessment of hospital workers: prospective comparative study",
+    "link": "https://www.bmj.com/content/387/bmj-2024-081814",
+    "source": "Hacker News",
+    "published": "2026-12-01T19:14:12+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50719589\">Comments</a>"
+  },
+  {
+    "title": "How Hot Are Mitochondria?",
+    "link": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+    "source": "Hacker News",
+    "published": "2026-12-01T15:58:51+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50716565\">Comments</a>"
   }
 ]
