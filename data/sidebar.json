@@ -1,6 +1,118 @@
 [
   {
-    "title": "Theta. The first foundation model of neural networks",
+    "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+    "link": "https://github.com/apple-aiml-research/ml-simplefold",
+    "source": "Hacker News",
+    "published": "2026-12-10T06:20:01+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50834275\">Comments</a>"
+  },
+  {
+    "title": "Show HN: Ultra-wideband pt. 1 \u2013 how it works",
+    "link": "https://awill.co/uwb-pt1",
+    "source": "Hacker News",
+    "published": "2026-12-10T05:26:16+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50833907\">Comments</a>"
+  },
+  {
+    "title": "Run iOS 27 as an App on Android",
+    "link": "https://github.com/tiann/iDroid",
+    "source": "Hacker News",
+    "published": "2026-12-10T04:39:10+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50833569\">Comments</a>"
+  },
+  {
+    "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+    "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "source": "Hacker News",
+    "published": "2026-12-10T04:24:35+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50833479\">Comments</a>"
+  },
+  {
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "link": "https://github.com/facebookresearch/universal-brain",
+    "source": "Hacker News",
+    "published": "2026-12-10T02:39:35+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50832741\">Comments</a>"
+  },
+  {
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "source": "Hacker News",
+    "published": "2026-12-10T01:10:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50831882\">Comments</a>"
+  },
+  {
+    "title": "Oil Wells Hidden in Plain Sight in L.A",
+    "link": "https://lamag.com/technology/hidden-oil-wells/",
+    "source": "Hacker News",
+    "published": "2026-12-10T00:34:37+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50831582\">Comments</a>"
+  },
+  {
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "source": "Hacker News",
+    "published": "2026-12-10T00:10:33+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50831338\">Comments</a>"
+  },
+  {
+    "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+    "link": "https://olo-desktop.com/",
+    "source": "Hacker News",
+    "published": "2026-12-09T21:29:44+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50829167\">Comments</a>"
+  },
+  {
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "source": "Hacker News",
+    "published": "2026-12-09T21:16:45+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50828982\">Comments</a>"
+  },
+  {
+    "title": ".NET Framework flaw lets unauthenticated attackers run code",
+    "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "source": "Hacker News",
+    "published": "2026-12-09T21:03:04+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50828804\">Comments</a>"
+  },
+  {
+    "title": "GPUI Has Its Own Repository",
+    "link": "https://zed.dev/blog/gpui-own-repository",
+    "source": "Hacker News",
+    "published": "2026-12-09T19:05:35+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50827147\">Comments</a>"
+  },
+  {
+    "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+    "link": "https://twitter.com/i/trending/2130681329087906197",
+    "source": "Hacker News",
+    "published": "2026-12-09T18:43:50+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50826766\">Comments</a>"
+  },
+  {
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "source": "Hacker News",
+    "published": "2026-12-09T18:16:47+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50826306\">Comments</a>"
+  },
+  {
+    "title": "Theta \u2013 A foundation model trained on neural network weights directly",
     "link": "https://weightspacelabs.ai/theta/",
     "source": "Hacker News",
     "published": "2026-12-09T14:59:58+00:00",
@@ -8,155 +120,43 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50823377\">Comments</a>"
   },
   {
-    "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-    "link": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "link": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
     "source": "Hacker News",
-    "published": "2026-12-09T14:33:33+00:00",
+    "published": "2026-12-09T01:34:33+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50823054\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50817238\">Comments</a>"
   },
   {
-    "title": "Why are we taking AI executives seriously?",
-    "link": "https://news.ycombinator.com/item?id=50822944",
+    "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+    "link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
     "source": "Hacker News",
-    "published": "2026-12-09T14:23:33+00:00",
+    "published": "2026-12-08T13:18:55+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50822944\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50807851\">Comments</a>"
   },
   {
-    "title": "The Intel 8087 chip: logarithm algorithms",
-    "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+    "title": "Toaster \u2013 turns whatever's playing into live Strudel code",
+    "link": "https://toaster.locust.lol",
     "source": "Hacker News",
-    "published": "2026-12-09T06:28:47+00:00",
+    "published": "2026-12-08T03:48:29+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50819142\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50804005\">Comments</a>"
   },
   {
-    "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-    "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+    "title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+    "link": "https://perthirtysix.com/how-the-heck-do-touchscreens-work",
     "source": "Hacker News",
-    "published": "2026-12-09T05:08:06+00:00",
+    "published": "2026-12-08T03:46:14+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50818663\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50803988\">Comments</a>"
   },
   {
-    "title": "Building a networking switch ASIC chip",
-    "link": "https://essenceia.github.io/projects/expresso/",
+    "title": "Ancient islanders ferried wallabies across the open sea",
+    "link": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
     "source": "Hacker News",
-    "published": "2026-12-09T03:59:54+00:00",
+    "published": "2026-12-06T16:16:35+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50818230\">Comments</a>"
-  },
-  {
-    "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-    "link": "https://github.com/google/anneal",
-    "source": "Hacker News",
-    "published": "2026-12-09T03:30:24+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50818064\">Comments</a>"
-  },
-  {
-    "title": "The Unruh effect, without the acceleration",
-    "link": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160",
-    "source": "Hacker News",
-    "published": "2026-12-08T20:36:42+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50814216\">Comments</a>"
-  },
-  {
-    "title": "On Czech Cubist architecture",
-    "link": "https://newcriterion.com/article/czech-please/",
-    "source": "Hacker News",
-    "published": "2026-12-08T20:18:14+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50813949\">Comments</a>"
-  },
-  {
-    "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-    "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-    "source": "Hacker News",
-    "published": "2026-12-08T19:57:30+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50813672\">Comments</a>"
-  },
-  {
-    "title": "Vega",
-    "link": "https://www.nianticspatial.com/blog/vega",
-    "source": "Hacker News",
-    "published": "2026-12-08T19:19:10+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50813095\">Comments</a>"
-  },
-  {
-    "title": "I am curious about the anti-AI motivations",
-    "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-    "source": "Hacker News",
-    "published": "2026-12-08T18:25:27+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50812260\">Comments</a>"
-  },
-  {
-    "title": "Nano Banana 3",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "source": "Hacker News",
-    "published": "2026-12-08T17:03:55+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50810966\">Comments</a>"
-  },
-  {
-    "title": "State of AI, 2026",
-    "link": "https://openrouter.ai/state-of-ai/2026",
-    "source": "Hacker News",
-    "published": "2026-12-08T17:00:16+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50810899\">Comments</a>"
-  },
-  {
-    "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-    "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-    "source": "Hacker News",
-    "published": "2026-12-08T14:48:53+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50809071\">Comments</a>"
-  },
-  {
-    "title": "Confessions of a Good Samaritan Coder",
-    "link": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
-    "source": "Hacker News",
-    "published": "2026-12-06T15:14:05+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50784426\">Comments</a>"
-  },
-  {
-    "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-    "link": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
-    "source": "Hacker News",
-    "published": "2026-12-06T13:36:30+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50783705\">Comments</a>"
-  },
-  {
-    "title": "The 10 Levels of Shader Math",
-    "link": "https://fragcoord.xyz/t/tf1bv2g5",
-    "source": "Hacker News",
-    "published": "2026-12-06T03:20:29+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50780575\">Comments</a>"
-  },
-  {
-    "title": "Why did big pharmaceutical companies abandon antibiotics?",
-    "link": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-    "source": "Hacker News",
-    "published": "2026-12-05T13:10:58+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50773150\">Comments</a>"
-  },
-  {
-    "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-    "link": "https://twitter.com/paulmillr/status/2129049156719427881",
-    "source": "Hacker News",
-    "published": "2026-12-05T07:26:42+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50771154\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50784972\">Comments</a>"
   }
 ]
