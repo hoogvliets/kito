@@ -1,6 +1,38 @@
 [
   {
-    "title": "Ask HN: What Are You Working On? (December 2026)",
+    "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+    "link": "https://colo.to/vtv.html",
+    "source": "Hacker News",
+    "published": "2026-12-14T00:45:48+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50883499\">Comments</a>"
+  },
+  {
+    "title": "Be sure to clean up your SPF records when moving hosts",
+    "link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+    "source": "Hacker News",
+    "published": "2026-12-14T00:33:06+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50883376\">Comments</a>"
+  },
+  {
+    "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+    "link": "https://vurt.org/articles/leaving-canonical/",
+    "source": "Hacker News",
+    "published": "2026-12-13T23:31:19+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50882876\">Comments</a>"
+  },
+  {
+    "title": "Native macOS on OnePlus Pad 2 Pro",
+    "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+    "source": "Hacker News",
+    "published": "2026-12-13T21:00:41+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50881180\">Comments</a>"
+  },
+  {
+    "title": "Ask HN: What are you working on? (December 2026)",
     "link": "https://news.ycombinator.com/item?id=50880426",
     "source": "Hacker News",
     "published": "2026-12-13T19:58:37+00:00",
@@ -16,52 +48,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50880229\">Comments</a>"
   },
   {
-    "title": "AI is writing the equivalent of the public internet every 15 days",
-    "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-    "source": "Hacker News",
-    "published": "2026-12-13T19:06:06+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50879862\">Comments</a>"
-  },
-  {
     "title": "Google Fi adds Verizon as a second 5G network",
     "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
     "source": "Hacker News",
     "published": "2026-12-13T18:56:23+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50879762\">Comments</a>"
-  },
-  {
-    "title": "Consider the Lobster (2004) [pdf]",
-    "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-    "source": "Hacker News",
-    "published": "2026-12-13T18:50:14+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50879699\">Comments</a>"
-  },
-  {
-    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-    "link": "https://www.air.security/blog-posts/ai-hulud",
-    "source": "Hacker News",
-    "published": "2026-12-13T18:47:49+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50879674\">Comments</a>"
-  },
-  {
-    "title": "A Language for Nobody",
-    "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-    "source": "Hacker News",
-    "published": "2026-12-13T16:38:05+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50878383\">Comments</a>"
-  },
-  {
-    "title": "Rust Needs to Decentralize",
-    "link": "https://jyn.dev/rust-needs-to-decentralize/",
-    "source": "Hacker News",
-    "published": "2026-12-13T15:46:35+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50877748\">Comments</a>"
   },
   {
     "title": "First steps on a new server",
@@ -72,14 +64,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50876802\">Comments</a>"
   },
   {
-    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-    "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-    "source": "Hacker News",
-    "published": "2026-12-13T14:26:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50876782\">Comments</a>"
-  },
-  {
     "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot",
     "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
     "source": "Hacker News",
@@ -88,36 +72,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50876644\">Comments</a>"
   },
   {
-    "title": "Ask HN: Best Podcasts of 2026?",
+    "title": "Ask HN: Best podcasts of 2026?",
     "link": "https://news.ycombinator.com/item?id=50876124",
     "source": "Hacker News",
     "published": "2026-12-13T13:22:22+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50876124\">Comments</a>"
-  },
-  {
-    "title": "Engineered fabric cools skin by up to 12\u00b0C in extreme heat",
-    "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-    "source": "Hacker News",
-    "published": "2026-12-13T11:30:43+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50875205\">Comments</a>"
-  },
-  {
-    "title": "Disappearing White Christmas",
-    "link": "https://www.adriankrebs.ch/blog/white-christmas/",
-    "source": "Hacker News",
-    "published": "2026-12-13T10:33:27+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50874752\">Comments</a>"
-  },
-  {
-    "title": "Ask HN: What are you optimistic about?",
-    "link": "https://news.ycombinator.com/item?id=50872798",
-    "source": "Hacker News",
-    "published": "2026-12-13T04:16:47+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50872798\">Comments</a>"
   },
   {
     "title": "A guide through civil court for people who show up alone",
@@ -128,12 +88,60 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50872748\">Comments</a>"
   },
   {
+    "title": "Opus and Sonnet keep breaking written rules in skills",
+    "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+    "source": "Hacker News",
+    "published": "2026-12-13T03:53:26+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50872677\">Comments</a>"
+  },
+  {
     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
     "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
     "source": "Hacker News",
     "published": "2026-12-12T21:18:38+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50869724\">Comments</a>"
+  },
+  {
+    "title": "Serial Diners Official Rules",
+    "link": "https://probability.ca/diners/rules.html",
+    "source": "Hacker News",
+    "published": "2026-12-12T19:38:39+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50868782\">Comments</a>"
+  },
+  {
+    "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+    "link": "https://lasergrid.app/?from=rd-hn2",
+    "source": "Hacker News",
+    "published": "2026-12-11T15:41:03+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50854572\">Comments</a>"
+  },
+  {
+    "title": "An Interactive HDD Simulator",
+    "link": "https://bitrotlab.com/hdd-simulator/",
+    "source": "Hacker News",
+    "published": "2026-12-11T14:52:22+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50853857\">Comments</a>"
+  },
+  {
+    "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+    "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+    "source": "Hacker News",
+    "published": "2026-12-11T11:08:44+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50851402\">Comments</a>"
+  },
+  {
+    "title": "Cryptography for normies \u2013 A brief primer on keys, tactics, and threats",
+    "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+    "source": "Hacker News",
+    "published": "2026-12-10T19:32:50+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50843049\">Comments</a>"
   },
   {
     "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
@@ -144,19 +152,11 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50839932\">Comments</a>"
   },
   {
-    "title": "Lap: A Lisp Assembly Program for x86-64",
-    "link": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+    "title": "Slatedb, Etcd in Rust",
+    "link": "https://github.com/slatedb/slatedb",
     "source": "Hacker News",
-    "published": "2026-12-10T15:28:41+00:00",
+    "published": "2026-12-06T21:47:15+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50839509\">Comments</a>"
-  },
-  {
-    "title": "An FSK radio on a tiny open-source chip",
-    "link": "https://zerotoasiccourse.com/fsk-radio/",
-    "source": "Hacker News",
-    "published": "2026-12-08T18:20:46+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50812187\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50788156\">Comments</a>"
   }
 ]
