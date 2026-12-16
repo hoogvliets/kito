@@ -1,5 +1,117 @@
 [
   {
+    "title": "Muse Ember 1.1",
+    "link": "https://dev.meta.ai/models/muse-ember",
+    "source": "Hacker News",
+    "published": "2026-12-16T20:31:53+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50925648\">Comments</a>"
+  },
+  {
+    "title": "Evaluating AI agents on open-ended computer architecture design",
+    "link": "https://arxiv.org/abs/2612.21142",
+    "source": "Hacker News",
+    "published": "2026-12-16T20:19:19+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50925475\">Comments</a>"
+  },
+  {
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "source": "Hacker News",
+    "published": "2026-12-16T20:07:25+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50925298\">Comments</a>"
+  },
+  {
+    "title": "Own Your Phone Initiative",
+    "link": "https://www.ownyourphone.org/",
+    "source": "Hacker News",
+    "published": "2026-12-16T19:58:25+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50925154\">Comments</a>"
+  },
+  {
+    "title": "Upcoming Critical PHP Security Release",
+    "link": "https://www.php.net/archive/2026.php",
+    "source": "Hacker News",
+    "published": "2026-12-16T19:56:01+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50925121\">Comments</a>"
+  },
+  {
+    "title": "Xorg-Server 26.1.0",
+    "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+    "source": "Hacker News",
+    "published": "2026-12-16T19:55:58+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50925118\">Comments</a>"
+  },
+  {
+    "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+    "link": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+    "source": "Hacker News",
+    "published": "2026-12-16T19:34:37+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50924795\">Comments</a>"
+  },
+  {
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "source": "Hacker News",
+    "published": "2026-12-16T19:19:40+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50924548\">Comments</a>"
+  },
+  {
+    "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+    "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "source": "Hacker News",
+    "published": "2026-12-16T19:15:05+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50924467\">Comments</a>"
+  },
+  {
+    "title": "The end of Anna's Archive",
+    "link": "https://annas-archive.gl/",
+    "source": "Hacker News",
+    "published": "2026-12-16T18:58:40+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50924202\">Comments</a>"
+  },
+  {
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "source": "Hacker News",
+    "published": "2026-12-16T18:45:47+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50923985\">Comments</a>"
+  },
+  {
+    "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+    "link": "https://www.workatastartup.com/jobs/130698",
+    "source": "Hacker News",
+    "published": "2026-12-16T17:00:27+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50922351\">Comments</a>"
+  },
+  {
+    "title": "AI undermines decades of research on effective problem solving",
+    "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "source": "Hacker News",
+    "published": "2026-12-16T16:23:17+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50921804\">Comments</a>"
+  },
+  {
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "link": "https://www.allstate.com/serviceupdate",
+    "source": "Hacker News",
+    "published": "2026-12-16T16:22:03+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50921788\">Comments</a>"
+  },
+  {
     "title": "Gemini Titanium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "source": "Hacker News",
@@ -8,15 +120,15 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50921547\">Comments</a>"
   },
   {
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "title": "What's using all my System Data on iOS?",
+    "link": "https://sebastian.io/blog/tracking-ios-storage-system-data",
     "source": "Hacker News",
-    "published": "2026-12-16T15:54:59+00:00",
+    "published": "2026-12-16T16:00:10+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50921426\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50921498\">Comments</a>"
   },
   {
-    "title": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
+    "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
     "link": "https://github.com/saadkamal/opensky",
     "source": "Hacker News",
     "published": "2026-12-16T15:19:06+00:00",
@@ -32,131 +144,19 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50920167\">Comments</a>"
   },
   {
-    "title": "Decoupling the Unix Dynamic Linker from the C Library",
-    "link": "https://arxiv.org/abs/2612.23815",
+    "title": "Finding Shakespeare in a Haystack",
+    "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
     "source": "Hacker News",
-    "published": "2026-12-16T14:01:47+00:00",
+    "published": "2026-12-16T14:11:47+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50919789\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50919927\">Comments</a>"
   },
   {
-    "title": "OpenAI: Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming/",
+    "title": "What Is Entropy? A Measure of Just How Little We Know",
+    "link": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
     "source": "Hacker News",
-    "published": "2026-12-16T13:05:07+00:00",
+    "published": "2026-12-13T08:16:41+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50919046\">Comments</a>"
-  },
-  {
-    "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-    "link": "https://blog.ui.com/article/introducing-unifi-remote",
-    "source": "Hacker News",
-    "published": "2026-12-16T12:02:30+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50918356\">Comments</a>"
-  },
-  {
-    "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-    "link": "https://www.ycombinator.com/companies/truevault",
-    "source": "Hacker News",
-    "published": "2026-12-16T12:00:12+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50918333\">Comments</a>"
-  },
-  {
-    "title": "Pwned Rewind: Your Data Breach History in Review",
-    "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-    "source": "Hacker News",
-    "published": "2026-12-16T10:19:51+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50917420\">Comments</a>"
-  },
-  {
-    "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-    "link": "https://cloud-lab-lovis.vercel.app",
-    "source": "Hacker News",
-    "published": "2026-12-16T10:14:21+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50917360\">Comments</a>"
-  },
-  {
-    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-    "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-    "source": "Hacker News",
-    "published": "2026-12-16T09:09:48+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50916849\">Comments</a>"
-  },
-  {
-    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-    "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-    "source": "Hacker News",
-    "published": "2026-12-16T03:48:24+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50914594\">Comments</a>"
-  },
-  {
-    "title": "AI attack tools are making margin calls on tech debt",
-    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "source": "Hacker News",
-    "published": "2026-12-16T03:26:39+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50914441\">Comments</a>"
-  },
-  {
-    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-    "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-    "source": "Hacker News",
-    "published": "2026-12-16T00:26:59+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50912948\">Comments</a>"
-  },
-  {
-    "title": "Gemini Decision 2",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "source": "Hacker News",
-    "published": "2026-12-15T22:07:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50911482\">Comments</a>"
-  },
-  {
-    "title": "OpenPilot 1.0",
-    "link": "https://blog.comma.ai/openpilot1.0/",
-    "source": "Hacker News",
-    "published": "2026-12-15T19:14:36+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50909348\">Comments</a>"
-  },
-  {
-    "title": "Researcher releases iOS zero-day after no response from Apple",
-    "link": "https://github.com/lostfnm/hotd0g",
-    "source": "Hacker News",
-    "published": "2026-12-15T16:03:32+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50906571\">Comments</a>"
-  },
-  {
-    "title": "WD TrackFlex switches between conventional and shingled capacity levels",
-    "link": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
-    "source": "Hacker News",
-    "published": "2026-12-14T10:22:52+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50887950\">Comments</a>"
-  },
-  {
-    "title": "Path to Flying FPV Quads",
-    "link": "https://spaq.in/blog/pov-fpv-path",
-    "source": "Hacker News",
-    "published": "2026-12-13T10:30:27+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50874729\">Comments</a>"
-  },
-  {
-    "title": "Myths of Maths: The Golden Ratio",
-    "link": "https://plus.maths.org/myths-maths-golden-ratio",
-    "source": "Hacker News",
-    "published": "2026-12-13T07:04:43+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50873515\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50873899\">Comments</a>"
   }
 ]
