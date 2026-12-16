@@ -1,14 +1,150 @@
 [
   {
-    "title": "Beal's Conjecture Solved [pdf]",
-    "link": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
     "source": "Hacker News",
-    "published": "2026-12-15T08:37:12+00:00",
+    "published": "2026-12-16T03:26:39+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50902382\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50914441\">Comments</a>"
   },
   {
-    "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+    "title": "Way faster lossless compression with LLMs",
+    "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+    "source": "Hacker News",
+    "published": "2026-12-16T01:42:12+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50913660\">Comments</a>"
+  },
+  {
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "link": "https://openintelligence.foundation/protect-open-models/",
+    "source": "Hacker News",
+    "published": "2026-12-16T00:36:57+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50913048\">Comments</a>"
+  },
+  {
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "source": "Hacker News",
+    "published": "2026-12-16T00:26:59+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50912948\">Comments</a>"
+  },
+  {
+    "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+    "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+    "source": "Hacker News",
+    "published": "2026-12-16T00:03:43+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50912733\">Comments</a>"
+  },
+  {
+    "title": "Gemini Decision 2",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "source": "Hacker News",
+    "published": "2026-12-15T22:07:20+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50911482\">Comments</a>"
+  },
+  {
+    "title": "AI was cheap until we couldn't work without it",
+    "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+    "source": "Hacker News",
+    "published": "2026-12-15T21:57:34+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50911359\">Comments</a>"
+  },
+  {
+    "title": "Statement on Blacklight Findings",
+    "link": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+    "source": "Hacker News",
+    "published": "2026-12-15T21:21:36+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50910904\">Comments</a>"
+  },
+  {
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "link": "https://www.health100.com/phr_privacy_policy",
+    "source": "Hacker News",
+    "published": "2026-12-15T20:48:44+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50910525\">Comments</a>"
+  },
+  {
+    "title": "OpenPilot 1.0",
+    "link": "https://blog.comma.ai/openpilot1.0/",
+    "source": "Hacker News",
+    "published": "2026-12-15T19:14:36+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50909348\">Comments</a>"
+  },
+  {
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "source": "Hacker News",
+    "published": "2026-12-15T18:36:08+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50908817\">Comments</a>"
+  },
+  {
+    "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+    "link": "https://news.ycombinator.com/item?id=50908326",
+    "source": "Hacker News",
+    "published": "2026-12-15T18:02:09+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50908326\">Comments</a>"
+  },
+  {
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "link": "https://github.com/rfgplk/fibmalloc",
+    "source": "Hacker News",
+    "published": "2026-12-15T17:26:23+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50907779\">Comments</a>"
+  },
+  {
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "link": "https://jo3-l.dev/posts/chonky-sdk/",
+    "source": "Hacker News",
+    "published": "2026-12-15T16:19:24+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50906767\">Comments</a>"
+  },
+  {
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "link": "https://github.com/lostfnm/hotd0g",
+    "source": "Hacker News",
+    "published": "2026-12-15T16:03:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50906571\">Comments</a>"
+  },
+  {
+    "title": "ZRuby: A Ruby Implementation in Zig",
+    "link": "https://github.com/tenderlove/zruby",
+    "source": "Hacker News",
+    "published": "2026-12-15T15:31:05+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50906148\">Comments</a>"
+  },
+  {
+    "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
+    "link": "https://news.ycombinator.com/item?id=50905886",
+    "source": "Hacker News",
+    "published": "2026-12-15T15:10:39+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50905886\">Comments</a>"
+  },
+  {
+    "title": "Go Contributions in the LLM Era",
+    "link": "https://go.dev/blog/llm-era",
+    "source": "Hacker News",
+    "published": "2026-12-15T14:53:47+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50905666\">Comments</a>"
+  },
+  {
+    "title": "Why scientists can't recreate the sound of Stradivarius violins",
     "link": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
     "source": "Hacker News",
     "published": "2026-12-15T06:54:54+00:00",
@@ -16,147 +152,11 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50901760\">Comments</a>"
   },
   {
-    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-    "link": "https://taggart-tech.com/edge/",
+    "title": "Reverse Engineering an USB mouse (2024)",
+    "link": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
     "source": "Hacker News",
-    "published": "2026-12-15T01:44:10+00:00",
+    "published": "2026-12-13T07:09:40+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50899866\">Comments</a>"
-  },
-  {
-    "title": "Haiku Activity and Contract Report, November 2026",
-    "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-    "source": "Hacker News",
-    "published": "2026-12-15T01:41:33+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50899849\">Comments</a>"
-  },
-  {
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "source": "Hacker News",
-    "published": "2026-12-15T00:41:50+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50899404\">Comments</a>"
-  },
-  {
-    "title": "Verification of the Alp\u00f6ge\u2013Anonymous\u2013Claude Lean Proofs",
-    "link": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-    "source": "Hacker News",
-    "published": "2026-12-15T00:05:28+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50899093\">Comments</a>"
-  },
-  {
-    "title": "Unauthorized access to the information system of France's Ministry of Finance",
-    "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-    "source": "Hacker News",
-    "published": "2026-12-14T21:12:33+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50897197\">Comments</a>"
-  },
-  {
-    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-    "link": "https://github.com/ds-kimi/keytremor",
-    "source": "Hacker News",
-    "published": "2026-12-14T20:43:21+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50896804\">Comments</a>"
-  },
-  {
-    "title": "Technical Review at Oxide",
-    "link": "https://rfd.shared.oxide.computer/rfd/0801",
-    "source": "Hacker News",
-    "published": "2026-12-14T19:25:33+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50895419\">Comments</a>"
-  },
-  {
-    "title": "I got hacked and now treat local security with more care",
-    "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-    "source": "Hacker News",
-    "published": "2026-12-14T19:14:50+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50895210\">Comments</a>"
-  },
-  {
-    "title": "Skydive",
-    "link": "https://openai.com/index/meet-skydive/",
-    "source": "Hacker News",
-    "published": "2026-12-14T19:02:44+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50895017\">Comments</a>"
-  },
-  {
-    "title": "Permission received from Arm to keep running this site",
-    "link": "https://arm.jonpalmisc.com/?date=20261214",
-    "source": "Hacker News",
-    "published": "2026-12-14T18:28:49+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50894458\">Comments</a>"
-  },
-  {
-    "title": "No home",
-    "link": "https://ethanmarcotte.com/wrote/no-home/",
-    "source": "Hacker News",
-    "published": "2026-12-14T18:15:13+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50894248\">Comments</a>"
-  },
-  {
-    "title": "I cut GTA Online loading times by 70% (2021)",
-    "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-    "source": "Hacker News",
-    "published": "2026-12-14T18:00:33+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50893962\">Comments</a>"
-  },
-  {
-    "title": "Gemini Agent",
-    "link": "https://gemini.google/overview/agent/",
-    "source": "Hacker News",
-    "published": "2026-12-14T17:12:31+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50893169\">Comments</a>"
-  },
-  {
-    "title": "HashiCorp HCP Terraform is still down after the weekend",
-    "link": "https://status.hashicorp.com",
-    "source": "Hacker News",
-    "published": "2026-12-14T12:58:59+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50889233\">Comments</a>"
-  },
-  {
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "link": "https://api-docs.deepseek.com/zh-cn/updates/",
-    "source": "Hacker News",
-    "published": "2026-12-14T12:40:17+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50889013\">Comments</a>"
-  },
-  {
-    "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-    "link": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-    "source": "Hacker News",
-    "published": "2026-12-13T04:18:08+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50872804\">Comments</a>"
-  },
-  {
-    "title": "Mecari \u2013 Japanese pronunciation and pitch accent predictor",
-    "link": "https://google.github.io/mecari/",
-    "source": "Hacker News",
-    "published": "2026-12-12T14:41:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50865952\">Comments</a>"
-  },
-  {
-    "title": "How to get P-384 certificates from Let's Encrypt",
-    "link": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-    "source": "Hacker News",
-    "published": "2026-12-11T15:14:40+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50854178\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50873534\">Comments</a>"
   }
 ]
