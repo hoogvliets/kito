@@ -1,11 +1,123 @@
 [
   {
-    "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-    "link": "https://news.ycombinator.com/item?id=50933620",
+    "title": "Go 1.28 Release Candidate is released",
+    "link": "https://go.dev/doc/go1.28",
     "source": "Hacker News",
-    "published": "2026-12-17T10:19:50+00:00",
+    "published": "2026-12-17T17:08:18+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50933620\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938897\">Comments</a>"
+  },
+  {
+    "title": "Claude Conjectures",
+    "link": "https://www.anthropic.com/conjectures",
+    "source": "Hacker News",
+    "published": "2026-12-17T17:05:34+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938868\">Comments</a>"
+  },
+  {
+    "title": "The Shrinking Half-Life of an Inference Advantage",
+    "link": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+    "source": "Hacker News",
+    "published": "2026-12-17T17:02:18+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938821\">Comments</a>"
+  },
+  {
+    "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+    "link": "https://tasklet.ai/careers/customer-success-engineer",
+    "source": "Hacker News",
+    "published": "2026-12-17T17:00:14+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938786\">Comments</a>"
+  },
+  {
+    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+    "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "source": "Hacker News",
+    "published": "2026-12-17T16:45:43+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938539\">Comments</a>"
+  },
+  {
+    "title": "WebKit Features for Safari 27.3",
+    "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+    "source": "Hacker News",
+    "published": "2026-12-17T16:40:27+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938459\">Comments</a>"
+  },
+  {
+    "title": "I Miss My Humans",
+    "link": "https://www.parand.com/i-miss-my-humans.html",
+    "source": "Hacker News",
+    "published": "2026-12-17T16:38:20+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938432\">Comments</a>"
+  },
+  {
+    "title": "Mistral 5 Flash and Nano",
+    "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+    "source": "Hacker News",
+    "published": "2026-12-17T16:05:10+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50937919\">Comments</a>"
+  },
+  {
+    "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+    "link": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+    "source": "Hacker News",
+    "published": "2026-12-17T15:52:14+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50937717\">Comments</a>"
+  },
+  {
+    "title": "USB Lidar",
+    "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+    "source": "Hacker News",
+    "published": "2026-12-17T15:17:25+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50937027\">Comments</a>"
+  },
+  {
+    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "link": "https://opencode.ai/changelog/v2.6.0",
+    "source": "Hacker News",
+    "published": "2026-12-17T15:01:06+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50936753\">Comments</a>"
+  },
+  {
+    "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+    "link": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
+    "source": "Hacker News",
+    "published": "2026-12-17T14:45:10+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50936494\">Comments</a>"
+  },
+  {
+    "title": "Bill C-22's passage is a generational mistake",
+    "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "source": "Hacker News",
+    "published": "2026-12-17T14:24:52+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50936183\">Comments</a>"
+  },
+  {
+    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "link": "https://news.ycombinator.com/item?id=50936177",
+    "source": "Hacker News",
+    "published": "2026-12-17T14:24:41+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50936177\">Comments</a>"
+  },
+  {
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+    "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "source": "Hacker News",
+    "published": "2026-12-17T14:22:02+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50936130\">Comments</a>"
   },
   {
     "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
@@ -16,22 +128,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50933107\">Comments</a>"
   },
   {
-    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-    "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-    "source": "Hacker News",
-    "published": "2026-12-17T01:12:08+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50928992\">Comments</a>"
-  },
-  {
-    "title": "Linux privilege escalation on every kernel from v4.20",
-    "link": "https://seclists.org/oss-sec/2026/q4/1214",
-    "source": "Hacker News",
-    "published": "2026-12-17T00:04:32+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50928210\">Comments</a>"
-  },
-  {
     "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
     "link": "https://news.ycombinator.com/item?id=50927980",
     "source": "Hacker News",
@@ -40,28 +136,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50927980\">Comments</a>"
   },
   {
-    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-    "link": "https://wisdomtable.ai/",
+    "title": "Evolving a Coding Font for Astigmatism",
+    "link": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
     "source": "Hacker News",
-    "published": "2026-12-16T23:02:25+00:00",
+    "published": "2026-12-16T21:03:11+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50927560\">Comments</a>"
-  },
-  {
-    "title": "Windscribe Is Leaving Canada",
-    "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-    "source": "Hacker News",
-    "published": "2026-12-16T22:05:48+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50926931\">Comments</a>"
-  },
-  {
-    "title": "Gemini Live 1 and Gemini Live Duplex 1",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "source": "Hacker News",
-    "published": "2026-12-16T20:07:25+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50925298\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50926093\">Comments</a>"
   },
   {
     "title": "Own Your Phone",
@@ -72,91 +152,11 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50925154\">Comments</a>"
   },
   {
-    "title": "Upcoming Critical PHP Security Release",
-    "link": "https://www.php.net/archive/2026.php",
-    "source": "Hacker News",
-    "published": "2026-12-16T19:56:01+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50925121\">Comments</a>"
-  },
-  {
-    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-    "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "source": "Hacker News",
-    "published": "2026-12-16T19:19:40+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50924548\">Comments</a>"
-  },
-  {
     "title": "The end of Anna's Archive",
     "link": "https://annas-archive.gl/",
     "source": "Hacker News",
     "published": "2026-12-16T18:58:40+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50924202\">Comments</a>"
-  },
-  {
-    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-    "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-    "source": "Hacker News",
-    "published": "2026-12-16T18:45:47+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50923985\">Comments</a>"
-  },
-  {
-    "title": "AI undermines decades of research on effective problem solving",
-    "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-    "source": "Hacker News",
-    "published": "2026-12-16T16:23:17+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50921804\">Comments</a>"
-  },
-  {
-    "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
-    "link": "https://github.com/saadkamal/opensky",
-    "source": "Hacker News",
-    "published": "2026-12-16T15:19:06+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50920909\">Comments</a>"
-  },
-  {
-    "title": "Micron and Apple expand partnership with American-made memory",
-    "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-    "source": "Hacker News",
-    "published": "2026-12-16T14:29:14+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50920167\">Comments</a>"
-  },
-  {
-    "title": "Bach and the Musical M\u00f6bius Strip",
-    "link": "https://plus.maths.org/topology-music-m-bius-strip",
-    "source": "Hacker News",
-    "published": "2026-12-15T07:01:50+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50901811\">Comments</a>"
-  },
-  {
-    "title": "FreeBSD 15.2",
-    "link": "https://www.freebsd.org/releases/15.2R/relnotes/",
-    "source": "Hacker News",
-    "published": "2026-12-15T04:20:48+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50900902\">Comments</a>"
-  },
-  {
-    "title": "2027 is prime year",
-    "link": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-    "source": "Hacker News",
-    "published": "2026-12-13T15:43:51+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50877720\">Comments</a>"
-  },
-  {
-    "title": "Typography of Neon Genesis Evangelion (2019)",
-    "link": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-    "source": "Hacker News",
-    "published": "2026-12-12T15:31:38+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50866380\">Comments</a>"
   }
 ]
