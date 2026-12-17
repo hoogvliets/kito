@@ -1,5 +1,45 @@
 [
   {
+    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+    "link": "https://www.workatastartup.com/jobs/131519",
+    "source": "Hacker News",
+    "published": "2026-12-17T21:00:10+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50942629\">Comments</a>"
+  },
+  {
+    "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+    "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "source": "Hacker News",
+    "published": "2026-12-17T20:44:55+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50942394\">Comments</a>"
+  },
+  {
+    "title": "Mojo v1.3.0",
+    "link": "https://mojolang.org/releases/v1.3.0/",
+    "source": "Hacker News",
+    "published": "2026-12-17T19:02:31+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50940786\">Comments</a>"
+  },
+  {
+    "title": "Mistral 5 Nano and Flash",
+    "link": "https://mistral.ai/news/mistral-5/",
+    "source": "Hacker News",
+    "published": "2026-12-17T18:33:57+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50940325\">Comments</a>"
+  },
+  {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "source": "Hacker News",
+    "published": "2026-12-17T17:43:42+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50939439\">Comments</a>"
+  },
+  {
     "title": "Go 1.28 Release Candidate is released",
     "link": "https://go.dev/doc/go1.28",
     "source": "Hacker News",
@@ -16,84 +56,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50938868\">Comments</a>"
   },
   {
-    "title": "The Shrinking Half-Life of an Inference Advantage",
-    "link": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-    "source": "Hacker News",
-    "published": "2026-12-17T17:02:18+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938821\">Comments</a>"
-  },
-  {
-    "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
-    "link": "https://tasklet.ai/careers/customer-success-engineer",
-    "source": "Hacker News",
-    "published": "2026-12-17T17:00:14+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938786\">Comments</a>"
-  },
-  {
-    "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-    "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-    "source": "Hacker News",
-    "published": "2026-12-17T16:45:43+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938539\">Comments</a>"
-  },
-  {
-    "title": "WebKit Features for Safari 27.3",
-    "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
-    "source": "Hacker News",
-    "published": "2026-12-17T16:40:27+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938459\">Comments</a>"
-  },
-  {
-    "title": "I Miss My Humans",
-    "link": "https://www.parand.com/i-miss-my-humans.html",
-    "source": "Hacker News",
-    "published": "2026-12-17T16:38:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938432\">Comments</a>"
-  },
-  {
-    "title": "Mistral 5 Flash and Nano",
-    "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-    "source": "Hacker News",
-    "published": "2026-12-17T16:05:10+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50937919\">Comments</a>"
-  },
-  {
-    "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
-    "link": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
-    "source": "Hacker News",
-    "published": "2026-12-17T15:52:14+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50937717\">Comments</a>"
-  },
-  {
-    "title": "USB Lidar",
-    "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-    "source": "Hacker News",
-    "published": "2026-12-17T15:17:25+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50937027\">Comments</a>"
-  },
-  {
-    "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "title": "Goodbye Electron: Native desktop and web on Rune",
     "link": "https://opencode.ai/changelog/v2.6.0",
     "source": "Hacker News",
     "published": "2026-12-17T15:01:06+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50936753\">Comments</a>"
-  },
-  {
-    "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
-    "link": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/",
-    "source": "Hacker News",
-    "published": "2026-12-17T14:45:10+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50936494\">Comments</a>"
   },
   {
     "title": "Bill C-22's passage is a generational mistake",
@@ -120,20 +88,60 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50936130\">Comments</a>"
   },
   {
-    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-    "link": "https://news.ycombinator.com/item?id=50933107",
+    "title": "BX3D Engine for NES",
+    "link": "https://www.bxfoundry.com/bx3d/",
     "source": "Hacker News",
-    "published": "2026-12-17T09:18:12+00:00",
+    "published": "2026-12-17T14:05:39+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50933107\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50935913\">Comments</a>"
   },
   {
-    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-    "link": "https://news.ycombinator.com/item?id=50927980",
+    "title": "UK House of Lords to be replaced with elected Senate",
+    "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
     "source": "Hacker News",
-    "published": "2026-12-16T23:44:46+00:00",
+    "published": "2026-12-17T12:12:01+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50927980\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50934614\">Comments</a>"
+  },
+  {
+    "title": "Sergey Brin's remaking of Google",
+    "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+    "source": "Hacker News",
+    "published": "2026-12-17T09:30:01+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50933214\">Comments</a>"
+  },
+  {
+    "title": "Bumbition \u2013 An alternative route to success in life",
+    "link": "https://www.noahpinion.blog/p/bumbition",
+    "source": "Hacker News",
+    "published": "2026-12-17T07:21:02+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50932152\">Comments</a>"
+  },
+  {
+    "title": "Unshredding the Epstein Files",
+    "link": "https://thijs.net/posts/epstein-files-unshredded",
+    "source": "Hacker News",
+    "published": "2026-12-17T04:44:07+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50930817\">Comments</a>"
+  },
+  {
+    "title": "Google Search now forcing login after 30 results",
+    "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "source": "Hacker News",
+    "published": "2026-12-17T00:17:40+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50928360\">Comments</a>"
+  },
+  {
+    "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+    "link": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+    "source": "Hacker News",
+    "published": "2026-12-16T23:36:45+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50927911\">Comments</a>"
   },
   {
     "title": "Evolving a Coding Font for Astigmatism",
@@ -144,19 +152,11 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50926093\">Comments</a>"
   },
   {
-    "title": "Own Your Phone",
-    "link": "https://www.ownyourphone.org/",
+    "title": "Internet Friends",
+    "link": "https://xkcd.com/3338/",
     "source": "Hacker News",
-    "published": "2026-12-16T19:58:25+00:00",
+    "published": "2026-12-16T18:53:47+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50925154\">Comments</a>"
-  },
-  {
-    "title": "The end of Anna's Archive",
-    "link": "https://annas-archive.gl/",
-    "source": "Hacker News",
-    "published": "2026-12-16T18:58:40+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50924202\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50924121\">Comments</a>"
   }
 ]
