@@ -1,19 +1,75 @@
 [
   {
-    "title": "What Should Students of Machine Learning Still Learn?",
-    "link": "https://arxiv.org/abs/2612.28743",
+    "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+    "link": "https://jessewaites.com/blog/post/robert-johnson",
     "source": "Hacker News",
-    "published": "2026-12-18T07:55:04+00:00",
+    "published": "2026-12-18T15:15:43+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50948271\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50952582\">Comments</a>"
   },
   {
-    "title": "Pgvector in Production: What Nobody Tells You",
-    "link": "https://xahidex.com/blog/pgvector-in-production",
+    "title": "The Future of Libjpeg-Turbo",
+    "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
     "source": "Hacker News",
-    "published": "2026-12-18T07:13:02+00:00",
+    "published": "2026-12-18T14:18:32+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50947972\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50951802\">Comments</a>"
+  },
+  {
+    "title": "Contabo got pwned. How bad is it? They'd like to know too",
+    "link": "https://chalmovsky.com/posts/contabo",
+    "source": "Hacker News",
+    "published": "2026-12-18T14:10:45+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50951711\">Comments</a>"
+  },
+  {
+    "title": "Using Apple's foundation models in Wolfram Language sessions",
+    "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+    "source": "Hacker News",
+    "published": "2026-12-18T13:52:56+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50951473\">Comments</a>"
+  },
+  {
+    "title": "Long Live Anna's Archive",
+    "link": "https://murugappan.com/long-live-annas-archive/",
+    "source": "Hacker News",
+    "published": "2026-12-18T13:33:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50951237\">Comments</a>"
+  },
+  {
+    "title": "Ask HN: Should HN have its own /meet page?",
+    "link": "https://news.ycombinator.com/item?id=50950472",
+    "source": "Hacker News",
+    "published": "2026-12-18T12:25:18+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50950472\">Comments</a>"
+  },
+  {
+    "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+    "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+    "source": "Hacker News",
+    "published": "2026-12-18T12:01:11+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50950255\">Comments</a>"
+  },
+  {
+    "title": "IP address retention by ISPs approved in Germany",
+    "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+    "source": "Hacker News",
+    "published": "2026-12-18T11:30:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50950000\">Comments</a>"
+  },
+  {
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "link": "https://hamel.dev/blog/posts/benchmarks/",
+    "source": "Hacker News",
+    "published": "2026-12-18T08:44:07+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50948647\">Comments</a>"
   },
   {
     "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
@@ -40,14 +96,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50947153\">Comments</a>"
   },
   {
-    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-    "link": "https://www.gr.inc/releases/relic",
-    "source": "Hacker News",
-    "published": "2026-12-18T04:32:10+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50946994\">Comments</a>"
-  },
-  {
     "title": "My first hardware project in Shenzhen",
     "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
     "source": "Hacker News",
@@ -56,28 +104,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50946561\">Comments</a>"
   },
   {
-    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-    "link": "https://arxiv.org/abs/2612.26424",
+    "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+    "link": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
     "source": "Hacker News",
-    "published": "2026-12-18T02:53:49+00:00",
+    "published": "2026-12-17T21:25:56+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50946331\">Comments</a>"
-  },
-  {
-    "title": "Mathocalypse Tracker",
-    "link": "https://defensesindepth.bio/mathocalypse-tracker/",
-    "source": "Hacker News",
-    "published": "2026-12-18T00:33:39+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50945279\">Comments</a>"
-  },
-  {
-    "title": "Pangram Bounty Claimed",
-    "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-    "source": "Hacker News",
-    "published": "2026-12-17T22:46:08+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50944080\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50942995\">Comments</a>"
   },
   {
     "title": "Keycloak authentication bypass/account takeover vulnerability",
@@ -88,14 +120,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50942394\">Comments</a>"
   },
   {
-    "title": "Magnolia, a free post-quantum CA operated in Europe",
-    "link": "https://blog.magnolia-ca.eu/hello/",
-    "source": "Hacker News",
-    "published": "2026-12-17T20:30:57+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50942178\">Comments</a>"
-  },
-  {
     "title": "Mistral 5 Nano and Flash",
     "link": "https://mistral.ai/news/mistral-5/",
     "source": "Hacker News",
@@ -104,28 +128,20 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50940325\">Comments</a>"
   },
   {
-    "title": "1Password autofill leaked name, email and partial card numbers",
-    "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-    "source": "Hacker News",
-    "published": "2026-12-17T17:43:42+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50939439\">Comments</a>"
-  },
-  {
-    "title": "Claude Conjectures",
-    "link": "https://www.anthropic.com/conjectures",
-    "source": "Hacker News",
-    "published": "2026-12-17T17:05:34+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50938868\">Comments</a>"
-  },
-  {
     "title": "Goodbye Electron: Native desktop and web on Rune",
     "link": "https://opencode.ai/changelog/v2.6.0",
     "source": "Hacker News",
     "published": "2026-12-17T15:01:06+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50936753\">Comments</a>"
+  },
+  {
+    "title": "Surprise find of pristine galaxy promises insights into first star formation",
+    "link": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
+    "source": "Hacker News",
+    "published": "2026-12-17T14:52:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50936608\">Comments</a>"
   },
   {
     "title": "Bill C-22's passage is a generational mistake",
@@ -142,21 +158,5 @@
     "published": "2026-12-17T06:42:36+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50931799\">Comments</a>"
-  },
-  {
-    "title": "Unshredding the Epstein Files",
-    "link": "https://thijs.net/posts/epstein-files-unshredded",
-    "source": "Hacker News",
-    "published": "2026-12-17T04:44:07+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50930817\">Comments</a>"
-  },
-  {
-    "title": "Internet Friends",
-    "link": "https://xkcd.com/3338/",
-    "source": "Hacker News",
-    "published": "2026-12-16T18:53:47+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50924121\">Comments</a>"
   }
 ]
