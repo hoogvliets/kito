@@ -1,5 +1,69 @@
 [
   {
+    "title": "What Should Students of Machine Learning Still Learn?",
+    "link": "https://arxiv.org/abs/2612.28743",
+    "source": "Hacker News",
+    "published": "2026-12-18T07:55:04+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50948271\">Comments</a>"
+  },
+  {
+    "title": "Pgvector in Production: What Nobody Tells You",
+    "link": "https://xahidex.com/blog/pgvector-in-production",
+    "source": "Hacker News",
+    "published": "2026-12-18T07:13:02+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50947972\">Comments</a>"
+  },
+  {
+    "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "link": "https://github.com/jonathanmuller/NoModem",
+    "source": "Hacker News",
+    "published": "2026-12-18T05:40:48+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50947421\">Comments</a>"
+  },
+  {
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "link": "https://github.com/web-casa/divemakeup",
+    "source": "Hacker News",
+    "published": "2026-12-18T05:30:04+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50947359\">Comments</a>"
+  },
+  {
+    "title": "The Hacker News community in your city",
+    "link": "https://meet.hn",
+    "source": "Hacker News",
+    "published": "2026-12-18T04:55:30+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50947153\">Comments</a>"
+  },
+  {
+    "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+    "link": "https://www.gr.inc/releases/relic",
+    "source": "Hacker News",
+    "published": "2026-12-18T04:32:10+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50946994\">Comments</a>"
+  },
+  {
+    "title": "My first hardware project in Shenzhen",
+    "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+    "source": "Hacker News",
+    "published": "2026-12-18T03:26:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50946561\">Comments</a>"
+  },
+  {
+    "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+    "link": "https://arxiv.org/abs/2612.26424",
+    "source": "Hacker News",
+    "published": "2026-12-18T02:53:49+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50946331\">Comments</a>"
+  },
+  {
     "title": "Mathocalypse Tracker",
     "link": "https://defensesindepth.bio/mathocalypse-tracker/",
     "source": "Hacker News",
@@ -8,28 +72,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50945279\">Comments</a>"
   },
   {
-    "title": "\u03a01: Expanding the Horizon of Physical Autonomy",
-    "link": "https://www.pi.website/blog/pi1",
+    "title": "Pangram Bounty Claimed",
+    "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
     "source": "Hacker News",
-    "published": "2026-12-18T00:32:18+00:00",
+    "published": "2026-12-17T22:46:08+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50945268\">Comments</a>"
-  },
-  {
-    "title": "Show HN: Kitten Red \u2013 compression ratios close to zlib -9, LZ4-like decode speed",
-    "link": "https://github.com/FedNazar/KittenRed",
-    "source": "Hacker News",
-    "published": "2026-12-17T22:46:15+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50944081\">Comments</a>"
-  },
-  {
-    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-    "link": "https://www.workatastartup.com/jobs/131519",
-    "source": "Hacker News",
-    "published": "2026-12-17T21:00:10+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50942629\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50944080\">Comments</a>"
   },
   {
     "title": "Keycloak authentication bypass/account takeover vulnerability",
@@ -46,14 +94,6 @@
     "published": "2026-12-17T20:30:57+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50942178\">Comments</a>"
-  },
-  {
-    "title": "Show HN: Whiteboard (YC W26) \u2013 code review for the 10k-line PR",
-    "link": "https://whiteboard.build/",
-    "source": "Hacker News",
-    "published": "2026-12-17T19:35:30+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50941287\">Comments</a>"
   },
   {
     "title": "Mistral 5 Nano and Flash",
@@ -96,30 +136,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50936183\">Comments</a>"
   },
   {
-    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-    "link": "https://news.ycombinator.com/item?id=50936177",
-    "source": "Hacker News",
-    "published": "2026-12-17T14:24:41+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50936177\">Comments</a>"
-  },
-  {
-    "title": "BX3D Engine for NES",
-    "link": "https://www.bxfoundry.com/bx3d/",
-    "source": "Hacker News",
-    "published": "2026-12-17T14:05:39+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50935913\">Comments</a>"
-  },
-  {
-    "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-    "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-    "source": "Hacker News",
-    "published": "2026-12-17T12:12:01+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50934614\">Comments</a>"
-  },
-  {
     "title": "Gmail \"Send as\" for third-party accounts is staying",
     "link": "https://support.google.com/mail/answer/17101213?hl=en",
     "source": "Hacker News",
@@ -134,22 +150,6 @@
     "published": "2026-12-17T04:44:07+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50930817\">Comments</a>"
-  },
-  {
-    "title": "Google Search now forcing login after 30 results",
-    "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-    "source": "Hacker News",
-    "published": "2026-12-17T00:17:40+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50928360\">Comments</a>"
-  },
-  {
-    "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-    "link": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-    "source": "Hacker News",
-    "published": "2026-12-16T23:36:45+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50927911\">Comments</a>"
   },
   {
     "title": "Internet Friends",
