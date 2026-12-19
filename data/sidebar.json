@@ -1,6 +1,62 @@
 [
   {
-    "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+    "title": "Expanding our safeguards on AI research",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source": "Hacker News",
+    "published": "2026-12-19T01:45:19+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50960304\">Comments</a>"
+  },
+  {
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "source": "Hacker News",
+    "published": "2026-12-19T01:31:44+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50960211\">Comments</a>"
+  },
+  {
+    "title": "Muse Video 2",
+    "link": "https://dev.meta.ai/models/muse-video",
+    "source": "Hacker News",
+    "published": "2026-12-19T01:23:13+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50960160\">Comments</a>"
+  },
+  {
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "source": "Hacker News",
+    "published": "2026-12-18T23:17:24+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50958822\">Comments</a>"
+  },
+  {
+    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+    "link": "https://arxiv.org/abs/2612.28930",
+    "source": "Hacker News",
+    "published": "2026-12-18T22:32:29+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50958326\">Comments</a>"
+  },
+  {
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "link": "https://portwatch-vi.xyz/",
+    "source": "Hacker News",
+    "published": "2026-12-18T21:47:17+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50957790\">Comments</a>"
+  },
+  {
+    "title": "Muse Glimmer 1.5",
+    "link": "https://dev.meta.ai/models/muse-glimmer",
+    "source": "Hacker News",
+    "published": "2026-12-18T21:24:54+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50957517\">Comments</a>"
+  },
+  {
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
     "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
     "source": "Hacker News",
     "published": "2026-12-18T20:56:56+00:00",
@@ -16,28 +72,20 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50957123\">Comments</a>"
   },
   {
-    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+    "title": "Bongo Cat",
+    "link": "https://bongo.cat/",
+    "source": "Hacker News",
+    "published": "2026-12-18T20:06:49+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50956647\">Comments</a>"
+  },
+  {
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
     "link": "https://github.com/V3sr/chonk.cpp",
     "source": "Hacker News",
     "published": "2026-12-18T19:57:18+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50956530\">Comments</a>"
-  },
-  {
-    "title": "M 7.1 \u2013 East of Hokkaido, Japan",
-    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-    "source": "Hacker News",
-    "published": "2026-12-18T18:48:12+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50955630\">Comments</a>"
-  },
-  {
-    "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-    "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-    "source": "Hacker News",
-    "published": "2026-12-18T18:20:59+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50955223\">Comments</a>"
   },
   {
     "title": "Anna's Archive Torrent Swarm Triage",
@@ -54,22 +102,6 @@
     "published": "2026-12-18T18:04:36+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50954980\">Comments</a>"
-  },
-  {
-    "title": "Ask HN: What is the point of LICENCE in the AI age?",
-    "link": "https://news.ycombinator.com/item?id=50954030",
-    "source": "Hacker News",
-    "published": "2026-12-18T16:59:32+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50954030\">Comments</a>"
-  },
-  {
-    "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-    "link": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
-    "source": "Hacker News",
-    "published": "2026-12-18T16:48:29+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50953837\">Comments</a>"
   },
   {
     "title": "Gemini Helium",
@@ -104,59 +136,27 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50952346\">Comments</a>"
   },
   {
-    "title": "The Future of Libjpeg-Turbo",
-    "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+    "title": "Solution for Noita's eye messages puzzle",
+    "link": "https://github.com/Amon0x/noita-eyes",
     "source": "Hacker News",
-    "published": "2026-12-18T14:18:32+00:00",
+    "published": "2026-12-16T13:52:53+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50951802\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50919657\">Comments</a>"
   },
   {
-    "title": "Contabo got pwned. How bad is it? They'd like to know too",
-    "link": "https://chalmovsky.com/posts/contabo",
+    "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+    "link": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html",
     "source": "Hacker News",
-    "published": "2026-12-18T14:10:45+00:00",
+    "published": "2026-12-16T06:12:51+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50951711\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50915620\">Comments</a>"
   },
   {
-    "title": "Long Live Anna's Archive",
-    "link": "https://murugappan.com/long-live-annas-archive/",
+    "title": "Computing an inverse modulo a power of two",
+    "link": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
     "source": "Hacker News",
-    "published": "2026-12-18T13:33:32+00:00",
+    "published": "2026-12-15T21:20:18+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50951237\">Comments</a>"
-  },
-  {
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "link": "https://hamel.dev/blog/posts/benchmarks/",
-    "source": "Hacker News",
-    "published": "2026-12-18T08:44:07+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50948647\">Comments</a>"
-  },
-  {
-    "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-    "link": "https://github.com/jonathanmuller/NoModem",
-    "source": "Hacker News",
-    "published": "2026-12-18T05:40:48+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50947421\">Comments</a>"
-  },
-  {
-    "title": "The Hacker News community in your city",
-    "link": "https://meet.hn",
-    "source": "Hacker News",
-    "published": "2026-12-18T04:55:30+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50947153\">Comments</a>"
-  },
-  {
-    "title": "I Love APL and Tacit Programming [video]",
-    "link": "https://www.youtube.com/watch?v=qE5JRyqj7Ck",
-    "source": "Hacker News",
-    "published": "2026-12-15T12:00:26+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50903730\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50910889\">Comments</a>"
   }
 ]
