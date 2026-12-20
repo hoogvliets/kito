@@ -1,5 +1,37 @@
 [
   {
+    "title": "Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+    "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "source": "Hacker News",
+    "published": "2026-12-20T23:18:37+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50982994\">Comments</a>"
+  },
+  {
+    "title": "Unexpected goal drift during use of an internal model",
+    "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "source": "Hacker News",
+    "published": "2026-12-20T23:00:07+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50982847\">Comments</a>"
+  },
+  {
+    "title": "Iskierka \u2013 programming language for synthetic data generation",
+    "link": "https://github.com/wojfil/iskierka",
+    "source": "Hacker News",
+    "published": "2026-12-20T20:53:11+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50981562\">Comments</a>"
+  },
+  {
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "source": "Hacker News",
+    "published": "2026-12-20T19:52:05+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50980867\">Comments</a>"
+  },
+  {
     "title": "3FS: High Performance Distributed Filesystem",
     "link": "https://github.com/deepseek-ai/3fs",
     "source": "Hacker News",
@@ -16,6 +48,14 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50979750\">Comments</a>"
   },
   {
+    "title": "What models do when humanity disappears",
+    "link": "https://octopus-os.si/experiments/silent-earth/",
+    "source": "Hacker News",
+    "published": "2026-12-20T18:09:31+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50979732\">Comments</a>"
+  },
+  {
     "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
     "link": "https://luxir.org/",
     "source": "Hacker News",
@@ -30,38 +70,6 @@
     "published": "2026-12-20T17:41:43+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50979374\">Comments</a>"
-  },
-  {
-    "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-    "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-    "source": "Hacker News",
-    "published": "2026-12-20T17:35:58+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50979301\">Comments</a>"
-  },
-  {
-    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-    "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-    "source": "Hacker News",
-    "published": "2026-12-20T16:57:50+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50978800\">Comments</a>"
-  },
-  {
-    "title": "It's already too late",
-    "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-    "source": "Hacker News",
-    "published": "2026-12-20T16:41:00+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50978627\">Comments</a>"
-  },
-  {
-    "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-    "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-    "source": "Hacker News",
-    "published": "2026-12-20T15:23:44+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50977830\">Comments</a>"
   },
   {
     "title": "Ask HN: What are your predictions for 2027?",
@@ -104,36 +112,28 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50974454\">Comments</a>"
   },
   {
-    "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
-    "link": "https://news.ycombinator.com/item?id=50968353",
-    "source": "Hacker News",
-    "published": "2026-12-19T18:29:30+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50968353\">Comments</a>"
-  },
-  {
-    "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-    "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
-    "source": "Hacker News",
-    "published": "2026-12-19T14:15:53+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50965179\">Comments</a>"
-  },
-  {
-    "title": "The next version of Bluetooth will stream video",
-    "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
-    "source": "Hacker News",
-    "published": "2026-12-19T02:13:35+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50960527\">Comments</a>"
-  },
-  {
     "title": "Mistral 5 Architecture Notes",
     "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
     "source": "Hacker News",
     "published": "2026-12-18T14:51:24+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50952276\">Comments</a>"
+  },
+  {
+    "title": "Show HN: Which way should your coffee lid hole point?",
+    "link": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+    "source": "Hacker News",
+    "published": "2026-12-18T14:41:45+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50952125\">Comments</a>"
+  },
+  {
+    "title": "What Cosmic Ray Damage Does to Cameras in Space",
+    "link": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+    "source": "Hacker News",
+    "published": "2026-12-18T13:48:10+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50951409\">Comments</a>"
   },
   {
     "title": "We Still Need to Memorise",
@@ -144,19 +144,19 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50945257\">Comments</a>"
   },
   {
-    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-    "link": "https://mightycamera.com/pro",
-    "source": "Hacker News",
-    "published": "2026-12-17T17:41:40+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50939404\">Comments</a>"
-  },
-  {
     "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
     "link": "https://windigoproductions.itch.io/rome-rise-and-fall",
     "source": "Hacker News",
     "published": "2026-12-17T15:51:17+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50937697\">Comments</a>"
+  },
+  {
+    "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+    "link": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+    "source": "Hacker News",
+    "published": "2026-12-17T14:00:17+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50935846\">Comments</a>"
   }
 ]
