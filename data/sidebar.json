@@ -1,19 +1,43 @@
 [
   {
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "link": "https://colinhacks.com/essays/typescript-content-mappers",
+    "source": "Hacker News",
+    "published": "2026-12-20T07:48:49+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50974454\">Comments</a>"
+  },
+  {
+    "title": "AMD's Venice SoC: Navigating the Data Canals",
+    "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+    "source": "Hacker News",
+    "published": "2026-12-20T03:36:13+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50973175\">Comments</a>"
+  },
+  {
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+    "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "source": "Hacker News",
+    "published": "2026-12-20T02:44:21+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50972876\">Comments</a>"
+  },
+  {
+    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+    "link": "https://github.com/gianklug/esp-dect",
+    "source": "Hacker News",
+    "published": "2026-12-20T02:43:03+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50972864\">Comments</a>"
+  },
+  {
     "title": "Claudnt: A chatbot that refuses every request",
     "link": "https://www.daniellitt.com/research-preview/",
     "source": "Hacker News",
     "published": "2026-12-20T02:16:33+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50972693\">Comments</a>"
-  },
-  {
-    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
-    "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-    "source": "Hacker News",
-    "published": "2026-12-20T01:22:26+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50972351\">Comments</a>"
   },
   {
     "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
@@ -32,30 +56,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50971112\">Comments</a>"
   },
   {
-    "title": "SSHush \u2013 a policy-aware SSH agent",
-    "link": "https://sshu.sh/",
-    "source": "Hacker News",
-    "published": "2026-12-19T22:27:57+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50970919\">Comments</a>"
-  },
-  {
-    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-    "link": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
-    "source": "Hacker News",
-    "published": "2026-12-19T20:49:45+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50969998\">Comments</a>"
-  },
-  {
-    "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-    "link": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
-    "source": "Hacker News",
-    "published": "2026-12-19T20:02:01+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50969462\">Comments</a>"
-  },
-  {
     "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "source": "Hacker News",
@@ -70,14 +70,6 @@
     "published": "2026-12-19T17:58:06+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50967977\">Comments</a>"
-  },
-  {
-    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-    "link": "https://github.com/the-shop/mitnc",
-    "source": "Hacker News",
-    "published": "2026-12-19T16:14:51+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50966598\">Comments</a>"
   },
   {
     "title": "1Password to stop using Linux devices after fake job interview led to breach",
@@ -112,20 +104,20 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50961166\">Comments</a>"
   },
   {
-    "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
-    "link": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
-    "source": "Hacker News",
-    "published": "2026-12-18T22:15:24+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50958100\">Comments</a>"
-  },
-  {
     "title": "City Wikis could make the internet kinda fun again",
     "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
     "source": "Hacker News",
     "published": "2026-12-18T18:47:10+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50955613\">Comments</a>"
+  },
+  {
+    "title": "Replicas halved p99 for my vector search; shards didn't",
+    "link": "https://philipychen.com/writing/replicate-vs-shard/",
+    "source": "Hacker News",
+    "published": "2026-12-18T18:23:16+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50955262\">Comments</a>"
   },
   {
     "title": "Notes from atop the A.I. summit",
@@ -144,19 +136,27 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50945868\">Comments</a>"
   },
   {
-    "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
-    "link": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+    "title": "5k chariots: the largest chariot battle ever fought",
+    "link": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
     "source": "Hacker News",
-    "published": "2026-12-17T08:42:05+00:00",
+    "published": "2026-12-17T12:43:59+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50932803\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50934922\">Comments</a>"
   },
   {
-    "title": "ADHD Simulator",
-    "link": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+    "title": "The reconstructed Simula 1986 standard is now available",
+    "link": "https://news.ycombinator.com/item?id=50929628",
     "source": "Hacker News",
-    "published": "2026-12-16T11:46:09+00:00",
+    "published": "2026-12-17T02:15:52+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50918178\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50929628\">Comments</a>"
+  },
+  {
+    "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+    "link": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+    "source": "Hacker News",
+    "published": "2026-12-16T12:40:13+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50918742\">Comments</a>"
   }
 ]
