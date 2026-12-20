@@ -1,19 +1,75 @@
 [
   {
-    "title": "Future of AI",
-    "link": "https://news.ycombinator.com/item?id=50977135",
+    "title": "3FS: High Performance Distributed Filesystem",
+    "link": "https://github.com/deepseek-ai/3fs",
     "source": "Hacker News",
-    "published": "2026-12-20T14:12:38+00:00",
+    "published": "2026-12-20T18:22:56+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50977135\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50979897\">Comments</a>"
   },
   {
-    "title": "What RLHF and human in the loop mean",
-    "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+    "title": "A 17 year old macOS bug",
+    "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
     "source": "Hacker News",
-    "published": "2026-12-20T13:27:42+00:00",
+    "published": "2026-12-20T18:11:16+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50976694\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50979750\">Comments</a>"
+  },
+  {
+    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+    "link": "https://luxir.org/",
+    "source": "Hacker News",
+    "published": "2026-12-20T17:54:24+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50979538\">Comments</a>"
+  },
+  {
+    "title": "Lode Runner 2099 (now with online vs/coop play)",
+    "link": "https://loderunner2099.techpique.com",
+    "source": "Hacker News",
+    "published": "2026-12-20T17:41:43+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50979374\">Comments</a>"
+  },
+  {
+    "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+    "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+    "source": "Hacker News",
+    "published": "2026-12-20T17:35:58+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50979301\">Comments</a>"
+  },
+  {
+    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+    "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+    "source": "Hacker News",
+    "published": "2026-12-20T16:57:50+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50978800\">Comments</a>"
+  },
+  {
+    "title": "It's already too late",
+    "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "source": "Hacker News",
+    "published": "2026-12-20T16:41:00+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50978627\">Comments</a>"
+  },
+  {
+    "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+    "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+    "source": "Hacker News",
+    "published": "2026-12-20T15:23:44+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50977830\">Comments</a>"
+  },
+  {
+    "title": "Ask HN: What are your predictions for 2027?",
+    "link": "https://news.ycombinator.com/item?id=50977627",
+    "source": "Hacker News",
+    "published": "2026-12-20T15:06:01+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50977627\">Comments</a>"
   },
   {
     "title": "Block Anthropic traffic from your websites",
@@ -22,22 +78,6 @@
     "published": "2026-12-20T12:37:23+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50976255\">Comments</a>"
-  },
-  {
-    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-    "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-    "source": "Hacker News",
-    "published": "2026-12-20T11:13:15+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50975635\">Comments</a>"
-  },
-  {
-    "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-    "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-    "source": "Hacker News",
-    "published": "2026-12-20T10:44:11+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50975457\">Comments</a>"
   },
   {
     "title": "40C3 \u2013 Schedule Calendar",
@@ -64,28 +104,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50974454\">Comments</a>"
   },
   {
-    "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-    "source": "Hacker News",
-    "published": "2026-12-20T00:59:15+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50972208\">Comments</a>"
-  },
-  {
     "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
     "link": "https://news.ycombinator.com/item?id=50968353",
     "source": "Hacker News",
     "published": "2026-12-19T18:29:30+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50968353\">Comments</a>"
-  },
-  {
-    "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-    "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
-    "source": "Hacker News",
-    "published": "2026-12-19T14:32:01+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50965336\">Comments</a>"
   },
   {
     "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
@@ -96,36 +120,20 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50965179\">Comments</a>"
   },
   {
-    "title": "What code looks like when you're blind",
-    "link": "https://quin.fyi/posts/what-code-looks-like.html",
+    "title": "The next version of Bluetooth will stream video",
+    "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
     "source": "Hacker News",
-    "published": "2026-12-19T14:10:05+00:00",
+    "published": "2026-12-19T02:13:35+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50965110\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50960527\">Comments</a>"
   },
   {
-    "title": "Announcing: Login with Bridgy",
-    "link": "https://blog.anew.social/announcing-login-with-bridgy/",
+    "title": "Mistral 5 Architecture Notes",
+    "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
     "source": "Hacker News",
-    "published": "2026-12-18T17:47:47+00:00",
+    "published": "2026-12-18T14:51:24+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50954783\">Comments</a>"
-  },
-  {
-    "title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
-    "link": "https://github.com/jordanful/supergif",
-    "source": "Hacker News",
-    "published": "2026-12-18T13:13:40+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50950997\">Comments</a>"
-  },
-  {
-    "title": "Great Stalacpipe Organ",
-    "link": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
-    "source": "Hacker News",
-    "published": "2026-12-18T11:46:35+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50950128\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50952276\">Comments</a>"
   },
   {
     "title": "We Still Need to Memorise",
@@ -150,13 +158,5 @@
     "published": "2026-12-17T15:51:17+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50937697\">Comments</a>"
-  },
-  {
-    "title": "The reconstructed Simula 1986 standard is now available",
-    "link": "https://news.ycombinator.com/item?id=50929628",
-    "source": "Hacker News",
-    "published": "2026-12-17T02:15:52+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50929628\">Comments</a>"
   }
 ]
