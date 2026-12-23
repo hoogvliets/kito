@@ -1,11 +1,99 @@
 [
   {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "link": "https://news.ycombinator.com/item?id=51016411",
+    "source": "Hacker News",
+    "published": "2026-12-23T00:28:03+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51016411\">Comments</a>"
+  },
+  {
+    "title": "letting go of an identity",
+    "link": "https://jaronpate.com/writing/2026/letting-go",
+    "source": "Hacker News",
+    "published": "2026-12-23T00:22:09+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51016339\">Comments</a>"
+  },
+  {
+    "title": "A woman who mapped the moon",
+    "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+    "source": "Hacker News",
+    "published": "2026-12-23T00:08:06+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51016173\">Comments</a>"
+  },
+  {
+    "title": "I love you, William Morris",
+    "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+    "source": "Hacker News",
+    "published": "2026-12-23T00:06:52+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51016158\">Comments</a>"
+  },
+  {
+    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+    "link": "https://tellviolet.com/",
+    "source": "Hacker News",
+    "published": "2026-12-22T22:48:24+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51015197\">Comments</a>"
+  },
+  {
+    "title": "An update on OpenAI's approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update/",
+    "source": "Hacker News",
+    "published": "2026-12-22T22:40:46+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51015090\">Comments</a>"
+  },
+  {
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "link": "https://mistral.ai/pricing/",
+    "source": "Hacker News",
+    "published": "2026-12-22T22:02:33+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51014479\">Comments</a>"
+  },
+  {
+    "title": "The Blood programming language",
+    "link": "https://github.com/anomalyco/blood",
+    "source": "Hacker News",
+    "published": "2026-12-22T20:37:35+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51013015\">Comments</a>"
+  },
+  {
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "source": "Hacker News",
+    "published": "2026-12-22T20:33:31+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51012951\">Comments</a>"
+  },
+  {
+    "title": "My challenge to everyone making TLA+ model checkers",
+    "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+    "source": "Hacker News",
+    "published": "2026-12-22T20:30:35+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51012902\">Comments</a>"
+  },
+  {
     "title": "Anthropic's Crypto-Notes",
     "link": "https://github.com/anthropics/crypto-notes",
     "source": "Hacker News",
     "published": "2026-12-22T19:56:29+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51012335\">Comments</a>"
+  },
+  {
+    "title": "Google got Gemini back to the frontier",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "source": "Hacker News",
+    "published": "2026-12-22T19:47:35+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51012173\">Comments</a>"
   },
   {
     "title": "Starship Caught",
@@ -16,60 +104,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51012156\">Comments</a>"
   },
   {
-    "title": "Trial finds Wolbachia cuts dengue infections by 69% and chikungunya by 73%",
-    "link": "https://www.worldmosquitoprogram.org/news-stories/news/wolbachia-brazil-evita-trial-dengue-chikungunya-results",
+    "title": "I do not consent to be governed by AI corporations",
+    "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
     "source": "Hacker News",
-    "published": "2026-12-22T19:19:08+00:00",
+    "published": "2026-12-22T19:28:08+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51011715\">Comments</a>"
-  },
-  {
-    "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
-    "link": "https://github.com/lone-lang/lone",
-    "source": "Hacker News",
-    "published": "2026-12-22T18:58:47+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51011417\">Comments</a>"
-  },
-  {
-    "title": "Ask HN: Are you going to stop using Claude at work?",
-    "link": "https://news.ycombinator.com/item?id=51010756",
-    "source": "Hacker News",
-    "published": "2026-12-22T18:13:58+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51010756\">Comments</a>"
-  },
-  {
-    "title": "Anthropic is speedrunning the \"trust\" problem",
-    "link": "https://news.ycombinator.com/item?id=51010557",
-    "source": "Hacker News",
-    "published": "2026-12-22T18:00:00+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51010557\">Comments</a>"
-  },
-  {
-    "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-    "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
-    "source": "Hacker News",
-    "published": "2026-12-22T17:56:45+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51010508\">Comments</a>"
-  },
-  {
-    "title": "Claude Opus 5.6 requires data retention by default",
-    "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-    "source": "Hacker News",
-    "published": "2026-12-22T17:21:32+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51009951\">Comments</a>"
-  },
-  {
-    "title": "You probably want to train your own decision model",
-    "link": "https://www.gradiated.com/library/train-your-own-decision-model/",
-    "source": "Hacker News",
-    "published": "2026-12-22T16:53:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51009503\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51011848\">Comments</a>"
   },
   {
     "title": "Tell HN: Upvote interesting stories on /newest",
@@ -88,12 +128,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51008586\">Comments</a>"
   },
   {
-    "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
-    "link": "https://twitter.com/alexmichael/status/2135050860703129608",
+    "title": "Ask HN: Best book you read in 2026?",
+    "link": "https://news.ycombinator.com/item?id=51008021",
     "source": "Hacker News",
-    "published": "2026-12-22T15:18:47+00:00",
+    "published": "2026-12-22T15:24:53+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51007925\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51008021\">Comments</a>"
   },
   {
     "title": "Endometriosis: A cancer-like phenomenon",
@@ -112,51 +152,11 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51006486\">Comments</a>"
   },
   {
-    "title": "Bosch launches official heat pump APIs for local and remote access",
-    "link": "https://developer.bosch-homecomfortgroup.com/",
-    "source": "Hacker News",
-    "published": "2026-12-22T11:36:06+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51005157\">Comments</a>"
-  },
-  {
-    "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-    "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-    "source": "Hacker News",
-    "published": "2026-12-22T06:05:14+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51002442\">Comments</a>"
-  },
-  {
-    "title": "Can an indoor antenna hear shooting stars?",
-    "link": "https://eirvane.com/meteores/en/",
-    "source": "Hacker News",
-    "published": "2026-12-22T03:17:04+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51001305\">Comments</a>"
-  },
-  {
-    "title": "Bike Around NYC",
-    "link": "https://bikenyc.netlify.app/",
-    "source": "Hacker News",
-    "published": "2026-12-22T01:48:30+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51000559\">Comments</a>"
-  },
-  {
     "title": "New York governor vetoes threat to the open web",
     "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
     "source": "Hacker News",
     "published": "2026-12-21T22:11:36+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=50998293\">Comments</a>"
-  },
-  {
-    "title": "Ruby 4.1 is the most memory efficient version of Ruby",
-    "link": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-    "source": "Hacker News",
-    "published": "2026-12-20T10:44:30+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50975459\">Comments</a>"
   }
 ]
