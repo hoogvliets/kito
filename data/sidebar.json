@@ -1,19 +1,115 @@
 [
   {
-    "title": "Microsoft's 1.4B Buildings",
-    "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
     "source": "Hacker News",
-    "published": "2026-12-23T07:44:01+00:00",
+    "published": "2026-12-23T17:46:50+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51019777\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51026332\">Comments</a>"
   },
   {
-    "title": "Show HN: Elda \u2013 Erlang with a simpler syntax and a live-reloading shell",
-    "link": "https://github.com/otthe/elda",
+    "title": "Inference Engineering for Decision Models",
+    "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
     "source": "Hacker News",
-    "published": "2026-12-23T07:13:13+00:00",
+    "published": "2026-12-23T17:15:15+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51019509\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51025904\">Comments</a>"
+  },
+  {
+    "title": "Shellvetica",
+    "link": "https://eieio.games/shellvetica/",
+    "source": "Hacker News",
+    "published": "2026-12-23T17:13:48+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51025885\">Comments</a>"
+  },
+  {
+    "title": "OSS Scanner: Early results and updates",
+    "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+    "source": "Hacker News",
+    "published": "2026-12-23T16:41:44+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51025439\">Comments</a>"
+  },
+  {
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "source": "Hacker News",
+    "published": "2026-12-23T16:29:20+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51025260\">Comments</a>"
+  },
+  {
+    "title": "Anthropic doesn't need you forever",
+    "link": "https://news.ycombinator.com/item?id=51025030",
+    "source": "Hacker News",
+    "published": "2026-12-23T16:13:27+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51025030\">Comments</a>"
+  },
+  {
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+    "link": "https://yle.fi/a/74-20263893",
+    "source": "Hacker News",
+    "published": "2026-12-23T14:00:19+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51023153\">Comments</a>"
+  },
+  {
+    "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "link": "https://github.com/erfanzar/inferrex",
+    "source": "Hacker News",
+    "published": "2026-12-23T13:43:24+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51022963\">Comments</a>"
+  },
+  {
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "source": "Hacker News",
+    "published": "2026-12-23T13:19:20+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51022703\">Comments</a>"
+  },
+  {
+    "title": "Undocumented Hacker News Features",
+    "link": "https://github.com/minimaxir/hacker-news-undocumented",
+    "source": "Hacker News",
+    "published": "2026-12-23T13:18:34+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51022690\">Comments</a>"
+  },
+  {
+    "title": "Companies Race to Make Their Cochlear Implants Invisible",
+    "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+    "source": "Hacker News",
+    "published": "2026-12-23T12:36:47+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51022222\">Comments</a>"
+  },
+  {
+    "title": "The UK Web Archive: continuing our work behind the scenes",
+    "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+    "source": "Hacker News",
+    "published": "2026-12-23T12:33:51+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51022194\">Comments</a>"
+  },
+  {
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "link": "https://news.ycombinator.com/item?id=51020354",
+    "source": "Hacker News",
+    "published": "2026-12-23T08:57:45+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51020354\">Comments</a>"
+  },
+  {
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "link": "https://news.ycombinator.com/item?id=51019938",
+    "source": "Hacker News",
+    "published": "2026-12-23T08:07:08+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51019938\">Comments</a>"
   },
   {
     "title": "Baldur's Gate II",
@@ -24,44 +120,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51019482\">Comments</a>"
   },
   {
-    "title": "Using GitHub from IPv6-only hosts",
-    "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-    "source": "Hacker News",
-    "published": "2026-12-23T07:02:00+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51019417\">Comments</a>"
-  },
-  {
-    "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
-    "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-    "source": "Hacker News",
-    "published": "2026-12-23T06:40:37+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51019266\">Comments</a>"
-  },
-  {
-    "title": "Targeted model compression leads to compute multipliers",
-    "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-    "source": "Hacker News",
-    "published": "2026-12-23T06:36:28+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51019239\">Comments</a>"
-  },
-  {
     "title": "Moonshot Kimi 3.2 Flash",
     "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
     "source": "Hacker News",
     "published": "2026-12-23T06:27:34+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51019176\">Comments</a>"
-  },
-  {
-    "title": "Happy Birthday, London Underground",
-    "link": "https://plus.maths.org/happy-birthday-london-underground",
-    "source": "Hacker News",
-    "published": "2026-12-23T06:14:19+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51019090\">Comments</a>"
   },
   {
     "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
@@ -72,91 +136,27 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51018472\">Comments</a>"
   },
   {
-    "title": "The bitter lesson is still upon us",
-    "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+    "title": "The vet who bought a field near Mantua and turned it into a haven for waterbirds",
+    "link": "https://www.repubblica.it/en/europe/people/2026/12/22/news/mantua_veterinarian_creates_valle_limosa_waterbird_sanctuary-425815685/",
     "source": "Hacker News",
-    "published": "2026-12-23T02:59:09+00:00",
+    "published": "2026-12-22T08:37:11+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51017768\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51003493\">Comments</a>"
   },
   {
-    "title": "Clint Eastwood has died",
-    "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "title": "C Appreciation: Curl",
+    "link": "https://aartaka.me/curl.html",
     "source": "Hacker News",
-    "published": "2026-12-23T01:42:43+00:00",
+    "published": "2026-12-22T03:05:33+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51017091\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51001215\">Comments</a>"
   },
   {
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "link": "https://news.ycombinator.com/item?id=51016411",
+    "title": "Finding Shakespeare in a Haystack",
+    "link": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
     "source": "Hacker News",
-    "published": "2026-12-23T00:28:03+00:00",
+    "published": "2026-12-16T14:11:47+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51016411\">Comments</a>"
-  },
-  {
-    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "link": "https://mistral.ai/pricing/",
-    "source": "Hacker News",
-    "published": "2026-12-22T22:02:33+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51014479\">Comments</a>"
-  },
-  {
-    "title": "Verified ZDR",
-    "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-    "source": "Hacker News",
-    "published": "2026-12-22T20:33:31+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51012951\">Comments</a>"
-  },
-  {
-    "title": "Google got Gemini back to the frontier",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-    "source": "Hacker News",
-    "published": "2026-12-22T19:47:35+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51012173\">Comments</a>"
-  },
-  {
-    "title": "Starship Caught",
-    "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-    "source": "Hacker News",
-    "published": "2026-12-22T19:46:26+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51012156\">Comments</a>"
-  },
-  {
-    "title": "Tell HN: Upvote interesting stories on /newest",
-    "link": "https://news.ycombinator.com/item?id=51008888",
-    "source": "Hacker News",
-    "published": "2026-12-22T16:16:01+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51008888\">Comments</a>"
-  },
-  {
-    "title": "Ask HN: Best book you read in 2026?",
-    "link": "https://news.ycombinator.com/item?id=51008021",
-    "source": "Hacker News",
-    "published": "2026-12-22T15:24:53+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51008021\">Comments</a>"
-  },
-  {
-    "title": "New York governor vetoes threat to the open web",
-    "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-    "source": "Hacker News",
-    "published": "2026-12-21T22:11:36+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50998293\">Comments</a>"
-  },
-  {
-    "title": "We're probably looking at the end of running \u201cstable versions\u201d",
-    "link": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-    "source": "Hacker News",
-    "published": "2026-12-21T03:05:02+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50984879\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50919927\">Comments</a>"
   }
 ]
