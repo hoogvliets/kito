@@ -1,5 +1,45 @@
 [
   {
+    "title": "Tell HN: Merry Christmas",
+    "link": "https://news.ycombinator.com/item?id=51042923",
+    "source": "Hacker News",
+    "published": "2026-12-24T21:21:53+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51042923\">Comments</a>"
+  },
+  {
+    "title": "Roc is sans-io",
+    "link": "https://arjunbajaj.com/roc-is-sans-io/",
+    "source": "Hacker News",
+    "published": "2026-12-24T20:40:16+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51042528\">Comments</a>"
+  },
+  {
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "link": "https://github.com/openai/codex/issues/70477",
+    "source": "Hacker News",
+    "published": "2026-12-24T20:02:13+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51042083\">Comments</a>"
+  },
+  {
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "source": "Hacker News",
+    "published": "2026-12-24T19:48:05+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51041924\">Comments</a>"
+  },
+  {
+    "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+    "link": "https://github.com/margelo/nitro-ui",
+    "source": "Hacker News",
+    "published": "2026-12-24T18:29:22+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51041036\">Comments</a>"
+  },
+  {
     "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
     "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
     "source": "Hacker News",
@@ -8,36 +48,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51040075\">Comments</a>"
   },
   {
-    "title": "Tell HN: Merry Christmas",
-    "link": "https://news.ycombinator.com/item?id=51039205",
-    "source": "Hacker News",
-    "published": "2026-12-24T15:58:26+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51039205\">Comments</a>"
-  },
-  {
     "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
     "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
     "source": "Hacker News",
     "published": "2026-12-24T15:42:51+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51039008\">Comments</a>"
-  },
-  {
-    "title": "Show HN: BUSE \u2013 Block Devices in Userspace",
-    "link": "https://github.com/guilt/buse",
-    "source": "Hacker News",
-    "published": "2026-12-24T13:12:45+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51037202\">Comments</a>"
-  },
-  {
-    "title": "OpenAI has banned composing music in Codex",
-    "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-    "source": "Hacker News",
-    "published": "2026-12-24T12:47:51+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51036911\">Comments</a>"
   },
   {
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -56,36 +72,60 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51036098\">Comments</a>"
   },
   {
-    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-    "link": "https://mackgrenfell.com/berlin-wall",
+    "title": "I built a live commentator for my kids' table hockey game",
+    "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
     "source": "Hacker News",
-    "published": "2026-12-24T11:07:04+00:00",
+    "published": "2026-12-24T10:33:33+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51035998\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51035762\">Comments</a>"
   },
   {
-    "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-    "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+    "title": "The IBM mainframe: How it runs and why it survives (2023)",
+    "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
     "source": "Hacker News",
-    "published": "2026-12-24T10:20:46+00:00",
+    "published": "2026-12-24T03:58:11+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51035653\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51032936\">Comments</a>"
   },
   {
-    "title": "Samsung moves SmartThings API access behind paywall",
-    "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+    "title": "A surgery could help prosthetics feel like a natural extension of the body",
+    "link": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
     "source": "Hacker News",
-    "published": "2026-12-24T08:12:25+00:00",
+    "published": "2026-12-24T00:09:53+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51034783\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51031019\">Comments</a>"
   },
   {
-    "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-    "link": "https://www.fermionresearch.com/research/neutrino-2/",
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
     "source": "Hacker News",
-    "published": "2026-12-24T06:01:58+00:00",
+    "published": "2026-12-23T23:50:16+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51033885\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51030842\">Comments</a>"
+  },
+  {
+    "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+    "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "source": "Hacker News",
+    "published": "2026-12-23T20:50:59+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51028723\">Comments</a>"
+  },
+  {
+    "title": "Show HN: Say Sans \u2013 see how English sounds",
+    "link": "https://adam.am/saysans/",
+    "source": "Hacker News",
+    "published": "2026-12-23T20:34:29+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51028540\">Comments</a>"
+  },
+  {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "source": "Hacker News",
+    "published": "2026-12-23T19:17:45+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51027595\">Comments</a>"
   },
   {
     "title": "Shellvetica",
@@ -96,67 +136,27 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51025885\">Comments</a>"
   },
   {
-    "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
-    "link": "https://www.hotcars.com/pontiac-made-just-72-last-great-muscle-car/",
+    "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+    "link": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
     "source": "Hacker News",
-    "published": "2026-12-23T13:03:36+00:00",
+    "published": "2026-12-23T15:29:43+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51022509\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51024401\">Comments</a>"
   },
   {
-    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "title": "Cutting files is a broken abstraction",
+    "link": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
     "source": "Hacker News",
-    "published": "2026-12-23T12:35:09+00:00",
+    "published": "2026-12-23T10:29:11+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51022204\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51021064\">Comments</a>"
   },
   {
-    "title": "Community Sans: an average of crowdsourced handwriting",
-    "link": "https://communitysans.com/",
+    "title": "Getting Started with Open Models",
+    "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
     "source": "Hacker News",
-    "published": "2026-12-23T01:25:21+00:00",
+    "published": "2026-12-21T14:59:51+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51016958\">Comments</a>"
-  },
-  {
-    "title": "Anatomy of a Shakespeare Discovery",
-    "link": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
-    "source": "Hacker News",
-    "published": "2026-12-22T23:19:21+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51015581\">Comments</a>"
-  },
-  {
-    "title": "New Inkling Interaction Model",
-    "link": "https://thinkingmachines.ai/news/inkling-interaction/",
-    "source": "Hacker News",
-    "published": "2026-12-22T19:03:56+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51011477\">Comments</a>"
-  },
-  {
-    "title": "The PalmPilot was a software wonderland\u2013no app store required",
-    "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
-    "source": "Hacker News",
-    "published": "2026-12-22T17:40:08+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51010247\">Comments</a>"
-  },
-  {
-    "title": "White-tailed deer glow under UV light, generating photoluminescence",
-    "link": "https://news.uga.edu/glowing-deer/",
-    "source": "Hacker News",
-    "published": "2026-12-22T17:27:32+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51010047\">Comments</a>"
-  },
-  {
-    "title": "We are entering the software singularity",
-    "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-    "source": "Hacker News",
-    "published": "2026-12-22T00:22:44+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=50999769\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=50991550\">Comments</a>"
   }
 ]
