@@ -1,5 +1,21 @@
 [
   {
+    "title": "UK Pirate Radio \u2013 the archive of British pirate radio stations",
+    "link": "https://ukpirateradio.co.uk/",
+    "source": "Hacker News",
+    "published": "2026-12-26T20:44:20+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51066416\">Comments</a>"
+  },
+  {
+    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "source": "Hacker News",
+    "published": "2026-12-26T17:35:31+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51063954\">Comments</a>"
+  },
+  {
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "source": "Hacker News",
@@ -8,44 +24,20 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51062875\">Comments</a>"
   },
   {
-    "title": "Global Blackboard service outage due to security incident",
-    "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-    "source": "Hacker News",
-    "published": "2026-12-26T16:09:16+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51062716\">Comments</a>"
-  },
-  {
-    "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-    "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "source": "Hacker News",
-    "published": "2026-12-26T15:33:02+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51062162\">Comments</a>"
-  },
-  {
-    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-    "link": "https://github.com/CyberTofue/Superintelligence-1",
-    "source": "Hacker News",
-    "published": "2026-12-26T15:29:30+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51062125\">Comments</a>"
-  },
-  {
-    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-    "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-    "source": "Hacker News",
-    "published": "2026-12-26T15:20:23+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51062008\">Comments</a>"
-  },
-  {
-    "title": "Everyone is building something and no one is using anything",
+    "title": "Tell HN: Everyone is building something and no one is using anything",
     "link": "https://news.ycombinator.com/item?id=51061881",
     "source": "Hacker News",
     "published": "2026-12-26T15:10:46+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51061881\">Comments</a>"
+  },
+  {
+    "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
+    "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "source": "Hacker News",
+    "published": "2026-12-26T14:51:39+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51061657\">Comments</a>"
   },
   {
     "title": "We are investigating a security incident affecting the Gem platform",
@@ -56,38 +48,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51061402\">Comments</a>"
   },
   {
-    "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-    "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-    "source": "Hacker News",
-    "published": "2026-12-26T14:19:02+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51061295\">Comments</a>"
-  },
-  {
-    "title": "Show HN: Last Page",
-    "link": "https://last-page-game.vercel.app",
-    "source": "Hacker News",
-    "published": "2026-12-26T14:18:15+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51061284\">Comments</a>"
-  },
-  {
-    "title": "Ask HN: Why are phone networks not compromised yet?",
-    "link": "https://news.ycombinator.com/item?id=51061126",
-    "source": "Hacker News",
-    "published": "2026-12-26T14:04:54+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51061126\">Comments</a>"
-  },
-  {
-    "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
-    "link": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
-    "source": "Hacker News",
-    "published": "2026-12-26T13:43:39+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51060935\">Comments</a>"
-  },
-  {
     "title": "Simpler, Faster, Alternative to Nix",
     "link": "https://namios.dev/",
     "source": "Hacker News",
@@ -96,20 +56,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51060641\">Comments</a>"
   },
   {
-    "title": "Lost our home in Georgia to eminent domain for a data center",
-    "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "title": "Logic Theorist",
+    "link": "https://en.wikipedia.org/wiki/Logic_Theorist",
     "source": "Hacker News",
-    "published": "2026-12-26T13:05:59+00:00",
+    "published": "2026-12-26T10:52:03+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51060623\">Comments</a>"
-  },
-  {
-    "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
-    "link": "https://9mothers.com/careers",
-    "source": "Hacker News",
-    "published": "2026-12-26T12:00:09+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51060154\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51059688\">Comments</a>"
   },
   {
     "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
@@ -120,36 +72,68 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51059526\">Comments</a>"
   },
   {
-    "title": "Glibc cbrt is not monotonic",
-    "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+    "title": "Moonotype: A font that runs Lua",
+    "link": "https://moonotype.jross.dev/",
     "source": "Hacker News",
-    "published": "2026-12-26T08:55:13+00:00",
+    "published": "2026-12-26T08:22:22+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51058956\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51058779\">Comments</a>"
   },
   {
-    "title": "Happy Eyeballs v3 in Firefox",
-    "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
     "source": "Hacker News",
-    "published": "2026-12-26T06:49:32+00:00",
+    "published": "2026-12-26T06:21:09+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51058181\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51058031\">Comments</a>"
   },
   {
-    "title": "End of an Era",
-    "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+    "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
     "source": "Hacker News",
-    "published": "2026-12-25T21:29:57+00:00",
+    "published": "2026-12-26T06:07:48+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51054158\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51057952\">Comments</a>"
   },
   {
-    "title": "Ask HN: What fiction books have you been reading in 2026?",
-    "link": "https://news.ycombinator.com/item?id=51053147",
+    "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+    "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
     "source": "Hacker News",
-    "published": "2026-12-25T19:53:20+00:00",
+    "published": "2026-12-26T00:31:37+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51053147\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51055663\">Comments</a>"
+  },
+  {
+    "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+    "link": "https://arxiv.org/abs/1507.05724",
+    "source": "Hacker News",
+    "published": "2026-12-25T22:33:15+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51054650\">Comments</a>"
+  },
+  {
+    "title": "Roughly Here: Finds where you are from network delay alone",
+    "link": "https://roughlyhere.com/",
+    "source": "Hacker News",
+    "published": "2026-12-25T20:55:43+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51053815\">Comments</a>"
+  },
+  {
+    "title": "CosyAI: Cooperative Self-Hosting",
+    "link": "https://cosyai.org/cooperative-self-hosting/",
+    "source": "Hacker News",
+    "published": "2026-12-25T19:23:56+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51052870\">Comments</a>"
+  },
+  {
+    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+    "link": "https://github.com/bazelbuild/bazel/issues/32824",
+    "source": "Hacker News",
+    "published": "2026-12-25T19:02:26+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51052680\">Comments</a>"
   },
   {
     "title": "Freenet 1.0",
@@ -158,5 +142,21 @@
     "published": "2026-12-25T18:01:56+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51052051\">Comments</a>"
+  },
+  {
+    "title": "We Built the Saturn V",
+    "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+    "source": "Hacker News",
+    "published": "2026-12-24T02:53:05+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51032454\">Comments</a>"
+  },
+  {
+    "title": "Lost in the Labyrinth: A Collector's Guide to Ergodic Literature",
+    "link": "https://beautifulbooks.info/ergodic-literature-guide/",
+    "source": "Hacker News",
+    "published": "2026-12-23T20:31:40+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51028505\">Comments</a>"
   }
 ]
