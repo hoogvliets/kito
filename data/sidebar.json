@@ -1,11 +1,67 @@
 [
   {
+    "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+    "link": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+    "source": "Hacker News",
+    "published": "2026-12-26T07:02:46+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51058253\">Comments</a>"
+  },
+  {
+    "title": "Happy Eyeballs v3 in Firefox",
+    "link": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "source": "Hacker News",
+    "published": "2026-12-26T06:49:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51058181\">Comments</a>"
+  },
+  {
+    "title": "Bookworm is a 3D PDF reader",
+    "link": "https://github.com/resarytrew/bookworm",
+    "source": "Hacker News",
+    "published": "2026-12-26T06:32:15+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51058093\">Comments</a>"
+  },
+  {
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "source": "Hacker News",
+    "published": "2026-12-26T06:21:09+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51058031\">Comments</a>"
+  },
+  {
+    "title": "In-browser STM32 bare metal Arduino-like IDE",
+    "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "source": "Hacker News",
+    "published": "2026-12-26T01:53:14+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51056331\">Comments</a>"
+  },
+  {
+    "title": "Thin NbP wires outperform copper in computer chips",
+    "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "source": "Hacker News",
+    "published": "2026-12-26T00:39:14+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51055742\">Comments</a>"
+  },
+  {
     "title": "150 Years of the Telephone",
     "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
     "source": "Hacker News",
     "published": "2026-12-25T22:34:07+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51054657\">Comments</a>"
+  },
+  {
+    "title": "End of an Era",
+    "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "source": "Hacker News",
+    "published": "2026-12-25T21:29:57+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51054158\">Comments</a>"
   },
   {
     "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
@@ -24,14 +80,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51053272\">Comments</a>"
   },
   {
-    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-    "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-    "source": "Hacker News",
-    "published": "2026-12-25T19:58:31+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51053188\">Comments</a>"
-  },
-  {
     "title": "Ask HN: What fiction books have you been reading in 2026?",
     "link": "https://news.ycombinator.com/item?id=51053147",
     "source": "Hacker News",
@@ -40,36 +88,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51053147\">Comments</a>"
   },
   {
-    "title": "Hy4.1 Flash",
-    "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-    "source": "Hacker News",
-    "published": "2026-12-25T19:50:33+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51053113\">Comments</a>"
-  },
-  {
-    "title": "Why does England have green belts?",
-    "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-    "source": "Hacker News",
-    "published": "2026-12-25T18:49:05+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51052555\">Comments</a>"
-  },
-  {
     "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
     "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
     "source": "Hacker News",
     "published": "2026-12-25T18:32:19+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51052363\">Comments</a>"
-  },
-  {
-    "title": "Challenging projects every programmer should try (2019)",
-    "link": "https://austinhenley.com/blog/challengingprojects.html",
-    "source": "Hacker News",
-    "published": "2026-12-25T18:26:27+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51052301\">Comments</a>"
   },
   {
     "title": "Freenet 1.0",
@@ -88,12 +112,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51051998\">Comments</a>"
   },
   {
-    "title": "Show HN: Rogue \u2013 Edit open-weight language models without using a refusal vector",
-    "link": "https://github.com/italianconcerto/roguelm",
+    "title": "Leonard Bernstein \u2013 What is a Melody? [video]",
+    "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
     "source": "Hacker News",
-    "published": "2026-12-25T17:48:18+00:00",
+    "published": "2026-12-25T17:44:51+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51051890\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51051835\">Comments</a>"
   },
   {
     "title": "Inference Cooperative",
@@ -102,22 +126,6 @@
     "published": "2026-12-25T15:49:54+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51050669\">Comments</a>"
-  },
-  {
-    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-    "link": "https://news.ycombinator.com/item?id=51050528",
-    "source": "Hacker News",
-    "published": "2026-12-25T15:34:21+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51050528\">Comments</a>"
-  },
-  {
-    "title": "Found a backdoor on my NixOS laptop",
-    "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-    "source": "Hacker News",
-    "published": "2026-12-25T14:59:10+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51050196\">Comments</a>"
   },
   {
     "title": "Post-Millennium Problem 1",
@@ -134,14 +142,6 @@
     "published": "2026-12-25T13:35:44+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51049398\">Comments</a>"
-  },
-  {
-    "title": "The Teletext Museum",
-    "link": "https://teletext.mb21.co.uk/",
-    "source": "Hacker News",
-    "published": "2026-12-25T12:03:11+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51048642\">Comments</a>"
   },
   {
     "title": "C-Portify: USB-B to USB-C conversion kit",
