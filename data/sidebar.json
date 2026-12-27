@@ -1,51 +1,107 @@
 [
   {
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "link": "http://chunkofcoal.com/posts/gpu-json/",
+    "source": "Hacker News",
+    "published": "2026-12-27T16:51:00+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51075712\">Comments</a>"
+  },
+  {
+    "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+    "link": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+    "source": "Hacker News",
+    "published": "2026-12-27T16:16:26+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51075346\">Comments</a>"
+  },
+  {
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "source": "Hacker News",
+    "published": "2026-12-27T15:05:27+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51074580\">Comments</a>"
+  },
+  {
+    "title": "Pulling Up the Ladder, Locking Down the Future",
+    "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "source": "Hacker News",
+    "published": "2026-12-27T15:02:38+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51074546\">Comments</a>"
+  },
+  {
+    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "link": "https://tinyapps.org/",
+    "source": "Hacker News",
+    "published": "2026-12-27T13:45:12+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51073734\">Comments</a>"
+  },
+  {
+    "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+    "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "source": "Hacker News",
+    "published": "2026-12-27T13:29:24+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51073598\">Comments</a>"
+  },
+  {
+    "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+    "link": "https://news.ycombinator.com/item?id=51073273",
+    "source": "Hacker News",
+    "published": "2026-12-27T12:48:39+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51073273\">Comments</a>"
+  },
+  {
+    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "link": "https://eprint.iacr.org/2026/3595",
+    "source": "Hacker News",
+    "published": "2026-12-27T11:10:56+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51072633\">Comments</a>"
+  },
+  {
+    "title": "He was one of the World's most wanted men. So he bought a west African country",
+    "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "source": "Hacker News",
+    "published": "2026-12-27T10:48:46+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51072509\">Comments</a>"
+  },
+  {
+    "title": "Asahi Linux Progress Linux 7.4",
+    "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "source": "Hacker News",
+    "published": "2026-12-27T10:13:54+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51072336\">Comments</a>"
+  },
+  {
+    "title": "Full Birch and Swinnerton-Dyer Conjecture",
+    "link": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+    "source": "Hacker News",
+    "published": "2026-12-27T10:10:21+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51072320\">Comments</a>"
+  },
+  {
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "link": "https://www.nippon.com/en/articles/-/58275",
+    "source": "Hacker News",
+    "published": "2026-12-27T09:16:39+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51072023\">Comments</a>"
+  },
+  {
     "title": "Dav1d 1.6.0 Concorde",
     "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
     "source": "Hacker News",
     "published": "2026-12-27T06:48:48+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51071146\">Comments</a>"
-  },
-  {
-    "title": "Stryker \u2013 What is mutation testing?",
-    "link": "https://stryker-mutator.io/docs/",
-    "source": "Hacker News",
-    "published": "2026-12-27T06:47:44+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51071138\">Comments</a>"
-  },
-  {
-    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-    "source": "Hacker News",
-    "published": "2026-12-27T04:46:00+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51070459\">Comments</a>"
-  },
-  {
-    "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
-    "link": "https://tianxingwu.github.io/pages/WorldFlow/",
-    "source": "Hacker News",
-    "published": "2026-12-27T04:36:46+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51070392\">Comments</a>"
-  },
-  {
-    "title": "OSAI Defense",
-    "link": "https://osaidefense.org/",
-    "source": "Hacker News",
-    "published": "2026-12-27T04:16:32+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51070257\">Comments</a>"
-  },
-  {
-    "title": "Dither is a programming language for creative coding",
-    "link": "https://dither-lang.netlify.app/",
-    "source": "Hacker News",
-    "published": "2026-12-27T03:57:34+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51070142\">Comments</a>"
   },
   {
     "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
@@ -56,30 +112,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51070087\">Comments</a>"
   },
   {
-    "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-    "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-    "source": "Hacker News",
-    "published": "2026-12-27T02:28:47+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51069516\">Comments</a>"
-  },
-  {
-    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-    "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "source": "Hacker News",
-    "published": "2026-12-26T21:18:28+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51066798\">Comments</a>"
-  },
-  {
-    "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
-    "link": "https://ukpirateradio.co.uk/",
-    "source": "Hacker News",
-    "published": "2026-12-26T20:44:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51066416\">Comments</a>"
-  },
-  {
     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
     "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
     "source": "Hacker News",
@@ -88,36 +120,28 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51065904\">Comments</a>"
   },
   {
-    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "title": "Verified optimization for Doppio, a Lean proof checker",
+    "link": "https://leanprover.github.io/doppio/",
     "source": "Hacker News",
-    "published": "2026-12-26T16:19:19+00:00",
+    "published": "2026-12-25T07:53:13+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51062875\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51047217\">Comments</a>"
   },
   {
-    "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
-    "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+    "link": "https://github.com/LewisOrton/tailremote",
     "source": "Hacker News",
-    "published": "2026-12-26T14:51:39+00:00",
+    "published": "2026-12-24T12:27:54+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51061657\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51036693\">Comments</a>"
   },
   {
-    "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-    "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+    "title": "I spent 4 days trying to fake a human mouse",
+    "link": "https://sylvestre.dev/blog/human-mouse-movement",
     "source": "Hacker News",
-    "published": "2026-12-26T00:31:37+00:00",
+    "published": "2026-12-24T10:27:21+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51055663\">Comments</a>"
-  },
-  {
-    "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
-    "link": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
-    "source": "Hacker News",
-    "published": "2026-12-24T12:03:17+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51036435\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51035710\">Comments</a>"
   },
   {
     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
@@ -126,30 +150,6 @@
     "published": "2026-12-24T09:07:27+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51035138\">Comments</a>"
-  },
-  {
-    "title": "Varifocal liquid lens slims and speeds photography optics",
-    "link": "https://newatlas.com/photography/flat-liquid-lens-nanoparticles/",
-    "source": "Hacker News",
-    "published": "2026-12-24T06:35:52+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51034145\">Comments</a>"
-  },
-  {
-    "title": "Revisiting Windows NT circa April 1991",
-    "link": "https://www.pcjs.org/blog/2026/12/21/",
-    "source": "Hacker News",
-    "published": "2026-12-24T05:09:37+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51033495\">Comments</a>"
-  },
-  {
-    "title": "Experimental Rust verifier for the SHRINCS signature scheme",
-    "link": "https://github.com/yuvadm/shrincs",
-    "source": "Hacker News",
-    "published": "2026-12-23T18:42:58+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51027089\">Comments</a>"
   },
   {
     "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
