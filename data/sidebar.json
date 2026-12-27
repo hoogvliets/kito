@@ -1,27 +1,67 @@
 [
   {
-    "title": "Nvidia GPUs and foundation models are obsolete",
-    "link": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+    "title": "Dav1d 1.6.0 Concorde",
+    "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
     "source": "Hacker News",
-    "published": "2026-12-27T02:36:47+00:00",
+    "published": "2026-12-27T06:48:48+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51069581\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51071146\">Comments</a>"
   },
   {
-    "title": "The Art of the Holzhausen",
-    "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+    "title": "Stryker \u2013 What is mutation testing?",
+    "link": "https://stryker-mutator.io/docs/",
     "source": "Hacker News",
-    "published": "2026-12-26T23:19:56+00:00",
+    "published": "2026-12-27T06:47:44+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51068052\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51071138\">Comments</a>"
   },
   {
-    "title": "Reflections on Gandhi (1949)",
-    "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+    "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
     "source": "Hacker News",
-    "published": "2026-12-26T21:38:21+00:00",
+    "published": "2026-12-27T04:46:00+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51067022\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51070459\">Comments</a>"
+  },
+  {
+    "title": "WorldFlow \u2013 Large-scale Text-to-Video Generation in Representation Space",
+    "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "source": "Hacker News",
+    "published": "2026-12-27T04:36:46+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51070392\">Comments</a>"
+  },
+  {
+    "title": "OSAI Defense",
+    "link": "https://osaidefense.org/",
+    "source": "Hacker News",
+    "published": "2026-12-27T04:16:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51070257\">Comments</a>"
+  },
+  {
+    "title": "Dither is a programming language for creative coding",
+    "link": "https://dither-lang.netlify.app/",
+    "source": "Hacker News",
+    "published": "2026-12-27T03:57:34+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51070142\">Comments</a>"
+  },
+  {
+    "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+    "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "source": "Hacker News",
+    "published": "2026-12-27T03:47:52+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51070087\">Comments</a>"
+  },
+  {
+    "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+    "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+    "source": "Hacker News",
+    "published": "2026-12-27T02:28:47+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51069516\">Comments</a>"
   },
   {
     "title": "Is buffer overflow detection already clean in Qwen3-32B?",
@@ -40,28 +80,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51066416\">Comments</a>"
   },
   {
-    "title": "C/C++: Faster Than Light Compiler",
-    "link": "https://rysana.com/ftlc",
-    "source": "Hacker News",
-    "published": "2026-12-26T20:23:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51066178\">Comments</a>"
-  },
-  {
     "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
     "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
     "source": "Hacker News",
     "published": "2026-12-26T20:01:22+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51065904\">Comments</a>"
-  },
-  {
-    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-    "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "source": "Hacker News",
-    "published": "2026-12-26T17:35:31+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51063954\">Comments</a>"
   },
   {
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -72,52 +96,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51062875\">Comments</a>"
   },
   {
-    "title": "How BART Works",
-    "link": "https://gaissmai.github.io/bart/",
-    "source": "Hacker News",
-    "published": "2026-12-26T16:00:24+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51062572\">Comments</a>"
-  },
-  {
-    "title": "Tell HN: Everyone is building something and no one is using anything",
-    "link": "https://news.ycombinator.com/item?id=51061881",
-    "source": "Hacker News",
-    "published": "2026-12-26T15:10:46+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51061881\">Comments</a>"
-  },
-  {
     "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
     "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
     "source": "Hacker News",
     "published": "2026-12-26T14:51:39+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51061657\">Comments</a>"
-  },
-  {
-    "title": "Publishing Git repos with a static site generator",
-    "link": "https://alexwlchan.net/2026/static-git/",
-    "source": "Hacker News",
-    "published": "2026-12-26T13:31:03+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51060847\">Comments</a>"
-  },
-  {
-    "title": "Simpler, Faster, Alternative to Nix",
-    "link": "https://namios.dev/",
-    "source": "Hacker News",
-    "published": "2026-12-26T13:08:10+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51060641\">Comments</a>"
-  },
-  {
-    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-    "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-    "source": "Hacker News",
-    "published": "2026-12-26T06:07:48+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51057952\">Comments</a>"
   },
   {
     "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
@@ -128,35 +112,51 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51055663\">Comments</a>"
   },
   {
-    "title": "Roughly Here: Finds where you are from network delay alone",
-    "link": "https://roughlyhere.com/",
+    "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+    "link": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
     "source": "Hacker News",
-    "published": "2026-12-25T20:55:43+00:00",
+    "published": "2026-12-24T12:03:17+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51053815\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51036435\">Comments</a>"
   },
   {
-    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-    "link": "https://github.com/bazelbuild/bazel/issues/32824",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "link": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
     "source": "Hacker News",
-    "published": "2026-12-25T19:02:26+00:00",
+    "published": "2026-12-24T09:07:27+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51052680\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51035138\">Comments</a>"
   },
   {
-    "title": "Rethinking the Linux desktop as a terminal multiplexer",
-    "link": "https://ratspace.io/",
+    "title": "Varifocal liquid lens slims and speeds photography optics",
+    "link": "https://newatlas.com/photography/flat-liquid-lens-nanoparticles/",
     "source": "Hacker News",
-    "published": "2026-12-25T08:42:21+00:00",
+    "published": "2026-12-24T06:35:52+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51047491\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51034145\">Comments</a>"
   },
   {
-    "title": "We Built the Saturn V",
-    "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+    "title": "Revisiting Windows NT circa April 1991",
+    "link": "https://www.pcjs.org/blog/2026/12/21/",
     "source": "Hacker News",
-    "published": "2026-12-24T02:53:05+00:00",
+    "published": "2026-12-24T05:09:37+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51032454\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51033495\">Comments</a>"
+  },
+  {
+    "title": "Experimental Rust verifier for the SHRINCS signature scheme",
+    "link": "https://github.com/yuvadm/shrincs",
+    "source": "Hacker News",
+    "published": "2026-12-23T18:42:58+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51027089\">Comments</a>"
+  },
+  {
+    "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+    "link": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+    "source": "Hacker News",
+    "published": "2026-12-23T14:53:05+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51023882\">Comments</a>"
   }
 ]
