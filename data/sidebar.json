@@ -1,19 +1,51 @@
 [
   {
-    "title": "rm -rf /usr (2011)",
-    "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "source": "Hacker News",
-    "published": "2026-12-29T05:28:12+00:00",
+    "published": "2026-12-29T14:16:35+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51099356\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51104011\">Comments</a>"
   },
   {
-    "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-    "link": "https://emeraldbook.org/news/dec-2526-2/",
+    "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+    "link": "https://github.com/constantterm/gln/tree/main",
     "source": "Hacker News",
-    "published": "2026-12-29T04:13:21+00:00",
+    "published": "2026-12-29T13:22:29+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51098769\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51103319\">Comments</a>"
+  },
+  {
+    "title": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
+    "link": "https://github.com/constantterm/gln",
+    "source": "Hacker News",
+    "published": "2026-12-29T11:58:22+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51102377\">Comments</a>"
+  },
+  {
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "source": "Hacker News",
+    "published": "2026-12-29T11:37:46+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51102198\">Comments</a>"
+  },
+  {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source": "Hacker News",
+    "published": "2026-12-29T11:12:53+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51101985\">Comments</a>"
+  },
+  {
+    "title": "Those times the US military tried to shoot down the planet Venus",
+    "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "source": "Hacker News",
+    "published": "2026-12-29T10:54:19+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51101836\">Comments</a>"
   },
   {
     "title": "Gratitude in the Time of Private Equity",
@@ -22,14 +54,6 @@
     "published": "2026-12-29T03:48:08+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51098599\">Comments</a>"
-  },
-  {
-    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-    "link": "https://facebookresearch.github.io/DeFormer/",
-    "source": "Hacker News",
-    "published": "2026-12-29T02:34:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51098063\">Comments</a>"
   },
   {
     "title": "OpenRouter for Uncensored Models",
@@ -56,14 +80,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51097400\">Comments</a>"
   },
   {
-    "title": "Inference Cooperative",
-    "link": "https://inference.coop/",
-    "source": "Hacker News",
-    "published": "2026-12-29T00:18:46+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51096845\">Comments</a>"
-  },
-  {
     "title": "The recovery of the Morris Worm's original source code, after 38 years",
     "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
     "source": "Hacker News",
@@ -72,28 +88,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51095312\">Comments</a>"
   },
   {
-    "title": "Check if Claude Desktop's hidden device check ran on your computer",
-    "link": "https://github.com/LayoutXML/Umber-Finch-check",
-    "source": "Hacker News",
-    "published": "2026-12-28T20:36:56+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51093851\">Comments</a>"
-  },
-  {
     "title": "Time to DeClaude",
     "link": "https://de-claude.net/",
     "source": "Hacker News",
     "published": "2026-12-28T20:36:07+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51093837\">Comments</a>"
-  },
-  {
-    "title": "Linux man-pages are no longer maintained due to lack of funding",
-    "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-    "source": "Hacker News",
-    "published": "2026-12-28T20:16:25+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51093501\">Comments</a>"
   },
   {
     "title": "The Mind of a DeepSeek Engineer",
@@ -112,14 +112,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51092981\">Comments</a>"
   },
   {
-    "title": "Mosquito biting preferences at a large music festival",
-    "link": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-    "source": "Hacker News",
-    "published": "2026-12-28T19:36:56+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51092939\">Comments</a>"
-  },
-  {
     "title": "Major breach of Ansible's official registry",
     "link": "https://lava.security/blog/ansible-galaxy-compromise",
     "source": "Hacker News",
@@ -136,27 +128,35 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51090336\">Comments</a>"
   },
   {
-    "title": "DOS64SMP \u2013 x86-64 DOS Extender",
-    "link": "https://github.com/TheWhiteAmbit/dos64smp",
+    "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+    "link": "https://iamtechartist.com/medical-imaging/",
     "source": "Hacker News",
-    "published": "2026-12-27T21:19:58+00:00",
+    "published": "2026-12-28T10:18:12+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51078317\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51085018\">Comments</a>"
   },
   {
-    "title": "NetBSD: The operating system that refuses to retire",
-    "link": "https://yespress.io/netbsd",
+    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "link": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
     "source": "Hacker News",
-    "published": "2026-12-27T08:02:30+00:00",
+    "published": "2026-12-26T17:03:18+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51071582\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51063549\">Comments</a>"
   },
   {
-    "title": "Lockfree Programming: A Mental Model",
-    "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+    "title": "Orbit verticality and size as predictors of vertical pupils in nocturnal mammals",
+    "link": "https://royalsocietypublishing.org/rspb/article/293/2085/20260990/484710/Orbit-verticality-and-body-size-as-predictors-of",
     "source": "Hacker News",
-    "published": "2026-12-27T02:22:32+00:00",
+    "published": "2026-12-26T16:52:27+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51069475\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51063393\">Comments</a>"
+  },
+  {
+    "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+    "link": "https://github.com/ReBIOS-Project/ReBIOS",
+    "source": "Hacker News",
+    "published": "2026-12-25T06:22:06+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51046697\">Comments</a>"
   }
 ]
