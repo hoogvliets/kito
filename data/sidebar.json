@@ -1,6 +1,70 @@
 [
   {
-    "title": "RSS is the best social media network/platform/protocol",
+    "title": "Computer, Please",
+    "link": "https://computerplease.dev/",
+    "source": "Hacker News",
+    "published": "2026-12-31T01:19:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51127216\">Comments</a>"
+  },
+  {
+    "title": "The Most Important Question of the Post-AI Era",
+    "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+    "source": "Hacker News",
+    "published": "2026-12-30T23:16:43+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51126021\">Comments</a>"
+  },
+  {
+    "title": "How to install Anubis on SteamOS",
+    "link": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "source": "Hacker News",
+    "published": "2026-12-30T23:00:52+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51125868\">Comments</a>"
+  },
+  {
+    "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+    "link": "https://csrc.nist.gov/projects/crypto-transitions",
+    "source": "Hacker News",
+    "published": "2026-12-30T22:47:32+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51125724\">Comments</a>"
+  },
+  {
+    "title": "Running Windows NT on a PlayStation 2",
+    "link": "https://rgsilva.com/blog/ps2-nt/",
+    "source": "Hacker News",
+    "published": "2026-12-30T22:37:27+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51125610\">Comments</a>"
+  },
+  {
+    "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+    "link": "https://arxiv.org/abs/2612.40127",
+    "source": "Hacker News",
+    "published": "2026-12-30T22:34:47+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51125566\">Comments</a>"
+  },
+  {
+    "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
+    "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "source": "Hacker News",
+    "published": "2026-12-30T22:09:49+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51125212\">Comments</a>"
+  },
+  {
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "source": "Hacker News",
+    "published": "2026-12-30T21:55:29+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51125003\">Comments</a>"
+  },
+  {
+    "title": "RSS is the best social media network/platform/protocol, here's why",
     "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
     "source": "Hacker News",
     "published": "2026-12-30T20:12:23+00:00",
@@ -16,60 +80,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51123381\">Comments</a>"
   },
   {
-    "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-    "link": "https://massr.net/maths/two-synthetic-rh/",
+    "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+    "link": "https://twitter.com/Scott_Helme/status/2138230239595503641",
     "source": "Hacker News",
-    "published": "2026-12-30T19:38:51+00:00",
+    "published": "2026-12-30T18:58:40+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51123175\">Comments</a>"
-  },
-  {
-    "title": "Past Imperfect: The art of telling the full story",
-    "link": "https://yalereview.org/article/yiyun-li-past-imperfect",
-    "source": "Hacker News",
-    "published": "2026-12-30T19:22:42+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51122943\">Comments</a>"
-  },
-  {
-    "title": "Show HN: Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale",
-    "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-    "source": "Hacker News",
-    "published": "2026-12-30T19:16:35+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51122864\">Comments</a>"
-  },
-  {
-    "title": "My Dinner with Rasputin (1924)",
-    "link": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-    "source": "Hacker News",
-    "published": "2026-12-30T19:16:23+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51122861\">Comments</a>"
-  },
-  {
-    "title": "Hollowing out the entirety of society and economy",
-    "link": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
-    "source": "Hacker News",
-    "published": "2026-12-30T18:10:57+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51121966\">Comments</a>"
-  },
-  {
-    "title": "SpaceX covertly used Anthropic AI to train Grok",
-    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-    "source": "Hacker News",
-    "published": "2026-12-30T18:09:34+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51121955\">Comments</a>"
-  },
-  {
-    "title": "Withings' reverses banning GrapheneOS after pressure",
-    "link": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-    "source": "Hacker News",
-    "published": "2026-12-30T17:30:17+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51121469\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51122603\">Comments</a>"
   },
   {
     "title": "Down the USB-C rabbit hole",
@@ -88,6 +104,14 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51120999\">Comments</a>"
   },
   {
+    "title": "Vegetables are now half as nutritious than 60 years ago",
+    "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "source": "Hacker News",
+    "published": "2026-12-30T16:38:42+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51120890\">Comments</a>"
+  },
+  {
     "title": "How LLMs work, an intuitive and visual guide",
     "link": "https://www.jonathanlhuang.com/llms/",
     "source": "Hacker News",
@@ -104,59 +128,35 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51120843\">Comments</a>"
   },
   {
-    "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-    "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "title": "Why I love Julia",
+    "link": "https://blog.ofdisorder.de/blogs/006.html",
     "source": "Hacker News",
-    "published": "2026-12-30T13:37:33+00:00",
+    "published": "2026-12-30T09:22:20+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51118740\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51116563\">Comments</a>"
   },
   {
-    "title": "A list of websites that are closed for the holidays",
-    "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+    "link": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
     "source": "Hacker News",
-    "published": "2026-12-30T10:37:45+00:00",
+    "published": "2026-12-29T13:00:09+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51117176\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51103003\">Comments</a>"
   },
   {
-    "title": "Marjorie Rice\u2019s Secret Pentagons (2017)",
-    "link": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/",
+    "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+    "link": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
     "source": "Hacker News",
-    "published": "2026-12-29T01:40:34+00:00",
+    "published": "2026-12-28T22:04:32+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51097614\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51095175\">Comments</a>"
   },
   {
-    "title": "Why you can't have more than 2,322,868 similarly\u2010named files in a Windows dir",
-    "link": "https://dreamstation.systems/personal/win83names.html",
+    "title": "The stubborn genius of Theodore Major",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
     "source": "Hacker News",
-    "published": "2026-12-29T01:24:31+00:00",
+    "published": "2026-12-28T18:11:00+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51097477\">Comments</a>"
-  },
-  {
-    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-    "link": "https://news.ycombinator.com/item?id=51090202",
-    "source": "Hacker News",
-    "published": "2026-12-28T16:44:20+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51090202\">Comments</a>"
-  },
-  {
-    "title": "A rare portrait of the newsroom on the night the Titanic sank",
-    "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-    "source": "Hacker News",
-    "published": "2026-12-27T20:21:44+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51077779\">Comments</a>"
-  },
-  {
-    "title": "ARMing Java: digging into an obscure hardware JVM",
-    "link": "https://fractalfir.github.io/generated_html/jazelle.html",
-    "source": "Hacker News",
-    "published": "2026-12-27T17:39:29+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51076195\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51091612\">Comments</a>"
   }
 ]
