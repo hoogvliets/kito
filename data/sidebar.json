@@ -1,5 +1,109 @@
 [
   {
+    "title": "Travis CI shutting down by July 2027",
+    "link": "https://news.ycombinator.com/item?id=51150413",
+    "source": "Hacker News",
+    "published": "2027-01-01T18:48:35+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51150413\">Comments</a>"
+  },
+  {
+    "title": "OoOpsie: A new project from Matt Godbolt",
+    "link": "https://ooopsie.dev/#program=sum-array",
+    "source": "Hacker News",
+    "published": "2027-01-01T18:32:25+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51150192\">Comments</a>"
+  },
+  {
+    "title": "TRELLIS.3",
+    "link": "https://microsoft.github.io/TRELLIS.3/",
+    "source": "Hacker News",
+    "published": "2027-01-01T17:06:58+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51148915\">Comments</a>"
+  },
+  {
+    "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+    "link": "https://www.workatastartup.com/jobs/130666",
+    "source": "Hacker News",
+    "published": "2027-01-01T17:00:54+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51148842\">Comments</a>"
+  },
+  {
+    "title": "Newer Claude seems more willing to implement user tracking",
+    "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "source": "Hacker News",
+    "published": "2027-01-01T16:38:30+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51148557\">Comments</a>"
+  },
+  {
+    "title": "Chongqing on Cyberpunk 35mm",
+    "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "source": "Hacker News",
+    "published": "2027-01-01T16:32:13+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51148479\">Comments</a>"
+  },
+  {
+    "title": "Functor, Applicative, Monad",
+    "link": "https://vitez.me/functor-applicative-monad",
+    "source": "Hacker News",
+    "published": "2027-01-01T16:00:09+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51148099\">Comments</a>"
+  },
+  {
+    "title": "What if the bottleneck is software demand, not supply?",
+    "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "source": "Hacker News",
+    "published": "2027-01-01T15:43:02+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51147917\">Comments</a>"
+  },
+  {
+    "title": "DINO.mp4: A tiny vision model compiled to H.264",
+    "link": "https://github.com/dimentary/dino-mp4",
+    "source": "Hacker News",
+    "published": "2027-01-01T15:29:57+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51147777\">Comments</a>"
+  },
+  {
+    "title": "Public Domain Day 2027 in Literature",
+    "link": "https://standardebooks.org/blog/public-domain-day-2027",
+    "source": "Hacker News",
+    "published": "2027-01-01T15:09:29+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51147592\">Comments</a>"
+  },
+  {
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "source": "Hacker News",
+    "published": "2027-01-01T15:04:49+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51147543\">Comments</a>"
+  },
+  {
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "link": "https://news.ycombinator.com/item?id=51146328",
+    "source": "Hacker News",
+    "published": "2027-01-01T13:04:49+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51146328\">Comments</a>"
+  },
+  {
+    "title": "localhost has automatic subdomains",
+    "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "source": "Hacker News",
+    "published": "2027-01-01T12:46:10+00:00",
+    "author": "Hacker News",
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51146184\">Comments</a>"
+  },
+  {
     "title": "Welp, my thesis problem is probably solved now",
     "link": "https://juliptic.github.io/posts/2026/12/welp/",
     "source": "Hacker News",
@@ -16,68 +120,12 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51144190\">Comments</a>"
   },
   {
-    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-    "link": "https://github.com/openai/codex/issues/71902",
-    "source": "Hacker News",
-    "published": "2027-01-01T07:21:10+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51143884\">Comments</a>"
-  },
-  {
     "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
     "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
     "source": "Hacker News",
     "published": "2027-01-01T05:54:22+00:00",
     "author": "Hacker News",
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51143406\">Comments</a>"
-  },
-  {
-    "title": "The Joy of Kintsugi",
-    "link": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-    "source": "Hacker News",
-    "published": "2027-01-01T04:28:53+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51142878\">Comments</a>"
-  },
-  {
-    "title": "Keeping SSH keys off my laptop",
-    "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-    "source": "Hacker News",
-    "published": "2027-01-01T01:13:03+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51141224\">Comments</a>"
-  },
-  {
-    "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-    "link": "https://news.ycombinator.com/item?id=51139671",
-    "source": "Hacker News",
-    "published": "2026-12-31T22:33:02+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51139671\">Comments</a>"
-  },
-  {
-    "title": "Open Problems in History",
-    "link": "https://historyproblems.com/about",
-    "source": "Hacker News",
-    "published": "2026-12-31T22:28:34+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51139625\">Comments</a>"
-  },
-  {
-    "title": "Squid reveal a different evolutionary route to complex nervous systems",
-    "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-    "source": "Hacker News",
-    "published": "2026-12-31T21:37:17+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51139122\">Comments</a>"
-  },
-  {
-    "title": "Grok 5",
-    "link": "https://spacexsi.com/news/grok-5",
-    "source": "Hacker News",
-    "published": "2026-12-31T20:43:39+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51138528\">Comments</a>"
   },
   {
     "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
@@ -88,22 +136,6 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51137492\">Comments</a>"
   },
   {
-    "title": "Optimus Gen 3 plays soccer [video]",
-    "link": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-    "source": "Hacker News",
-    "published": "2026-12-31T19:00:02+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51137210\">Comments</a>"
-  },
-  {
-    "title": "Bliss lies on the other side of boredom",
-    "link": "https://www.henrikkarlsson.xyz/p/boredom",
-    "source": "Hacker News",
-    "published": "2026-12-31T18:36:08+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51136895\">Comments</a>"
-  },
-  {
     "title": "River-1-Base: 2.66T-parameter open-weight model",
     "link": "https://river.ai/river-1-base",
     "source": "Hacker News",
@@ -112,51 +144,19 @@
     "summary": "<a href=\"https://news.ycombinator.com/item?id=51136885\">Comments</a>"
   },
   {
-    "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
-    "link": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+    "title": "Show HN: Big Wide \u2013 A social network built on RSS",
+    "link": "https://bigwide.net/",
     "source": "Hacker News",
-    "published": "2026-12-31T08:51:18+00:00",
+    "published": "2026-12-31T16:57:51+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51130173\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51135410\">Comments</a>"
   },
   {
-    "title": "Espix: A small Unix-like operating system for the ESP32",
-    "link": "https://github.com/RoanBrand/espix",
+    "title": "The Bell: A Muon Detecting Christmas Ornament",
+    "link": "https://github.com/idlehandsdev/the-bell",
     "source": "Hacker News",
-    "published": "2026-12-31T05:17:39+00:00",
+    "published": "2026-12-29T23:25:45+00:00",
     "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51128948\">Comments</a>"
-  },
-  {
-    "title": "TinyGo on a Macintosh Plus",
-    "link": "https://dave.cheney.net/tinygo-m68k/",
-    "source": "Hacker News",
-    "published": "2026-12-30T20:44:14+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51124141\">Comments</a>"
-  },
-  {
-    "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-    "link": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-    "source": "Hacker News",
-    "published": "2026-12-30T04:35:53+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51114427\">Comments</a>"
-  },
-  {
-    "title": "\"Read Kierkegaard. and Flush.\"",
-    "link": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
-    "source": "Hacker News",
-    "published": "2026-12-29T19:37:40+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51108697\">Comments</a>"
-  },
-  {
-    "title": "First year of Paseo, and what's next",
-    "link": "https://paseo.sh/blog/first-year-of-paseo",
-    "source": "Hacker News",
-    "published": "2026-12-29T14:07:57+00:00",
-    "author": "Hacker News",
-    "summary": "<a href=\"https://news.ycombinator.com/item?id=51103908\">Comments</a>"
+    "summary": "<a href=\"https://news.ycombinator.com/item?id=51111830\">Comments</a>"
   }
 ]
